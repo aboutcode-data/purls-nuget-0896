@@ -6,6 +6,9 @@
 - pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.209
 - pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.210
 - pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.256
+- pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.335
+- pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.365
+- pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.398
 - pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.73
 - pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.9
 - pkg:nuget/TKWF.Ext.Emailing@0.3.1-preview.0.98

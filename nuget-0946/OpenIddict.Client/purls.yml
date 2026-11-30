@@ -51,6 +51,7 @@
 - pkg:nuget/OpenIddict.Client@7.0.0-preview.3.25264.86
 - pkg:nuget/OpenIddict.Client@7.0.0-preview.4.25313.34
 - pkg:nuget/OpenIddict.Client@7.1.0
+- pkg:nuget/OpenIddict.Client@7.10.0
 - pkg:nuget/OpenIddict.Client@7.2.0
 - pkg:nuget/OpenIddict.Client@7.3.0
 - pkg:nuget/OpenIddict.Client@8.0.0-preview.6.26564.67

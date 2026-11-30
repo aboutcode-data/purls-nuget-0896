@@ -1,1 +1,2 @@
+- pkg:nuget/Tooark.Entities.EntityFrameworkCore@4.12.0
 - pkg:nuget/Tooark.Entities.EntityFrameworkCore@4.9.0

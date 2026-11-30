@@ -27,3 +27,4 @@
 - pkg:nuget/TUnit.Logging.Microsoft@1.74.0
 - pkg:nuget/TUnit.Logging.Microsoft@1.75.0
 - pkg:nuget/TUnit.Logging.Microsoft@1.81.16
+- pkg:nuget/TUnit.Logging.Microsoft@1.88.3

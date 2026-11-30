@@ -1,1 +1,2 @@
 - pkg:nuget/Themis.Inference.Gguf@2.0.3
+- pkg:nuget/Themis.Inference.Gguf@4.8.0

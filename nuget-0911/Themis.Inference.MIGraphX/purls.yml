@@ -1,1 +1,2 @@
 - pkg:nuget/Themis.Inference.MIGraphX@2.0.3-preview
+- pkg:nuget/Themis.Inference.MIGraphX@4.8.0-preview

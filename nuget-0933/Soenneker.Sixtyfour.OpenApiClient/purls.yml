@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Sixtyfour.OpenApiClient@11.0.129
 - pkg:nuget/Soenneker.Sixtyfour.OpenApiClient@11.0.132
 - pkg:nuget/Soenneker.Sixtyfour.OpenApiClient@11.0.133
+- pkg:nuget/Soenneker.Sixtyfour.OpenApiClient@11.0.135
 - pkg:nuget/Soenneker.Sixtyfour.OpenApiClient@11.0.99
 - pkg:nuget/Soenneker.Sixtyfour.OpenApiClient@4.0.20
 - pkg:nuget/Soenneker.Sixtyfour.OpenApiClient@4.0.24

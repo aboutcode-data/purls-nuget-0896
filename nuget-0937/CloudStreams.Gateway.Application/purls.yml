@@ -1,3 +1,4 @@
+- pkg:nuget/CloudStreams.Gateway.Application@0.101.0
 - pkg:nuget/CloudStreams.Gateway.Application@0.11.0
 - pkg:nuget/CloudStreams.Gateway.Application@0.12.0
 - pkg:nuget/CloudStreams.Gateway.Application@0.13.0
@@ -46,3 +47,4 @@
 - pkg:nuget/CloudStreams.Gateway.Application@0.9.0
 - pkg:nuget/CloudStreams.Gateway.Application@0.92.0
 - pkg:nuget/CloudStreams.Gateway.Application@0.95.0
+- pkg:nuget/CloudStreams.Gateway.Application@0.98.0

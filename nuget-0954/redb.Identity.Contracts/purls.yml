@@ -2,3 +2,5 @@
 - pkg:nuget/redb.Identity.Contracts@1.2.2
 - pkg:nuget/redb.Identity.Contracts@3.7.0
 - pkg:nuget/redb.Identity.Contracts@3.7.1
+- pkg:nuget/redb.Identity.Contracts@4.5.1
+- pkg:nuget/redb.Identity.Contracts@4.7.8

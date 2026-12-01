@@ -3,6 +3,7 @@
 - pkg:nuget/NEventStore@10.1.0
 - pkg:nuget/NEventStore@10.1.0-beta.1
 - pkg:nuget/NEventStore@10.1.1
+- pkg:nuget/NEventStore@10.2.1
 - pkg:nuget/NEventStore@4.0.0.15
 - pkg:nuget/NEventStore@4.1.0.10
 - pkg:nuget/NEventStore@4.1.0.7

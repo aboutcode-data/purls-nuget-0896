@@ -7,3 +7,5 @@
 - pkg:nuget/TinyBDD.Extensions.FileBased@0.19.28
 - pkg:nuget/TinyBDD.Extensions.FileBased@0.19.31
 - pkg:nuget/TinyBDD.Extensions.FileBased@0.19.33
+- pkg:nuget/TinyBDD.Extensions.FileBased@0.19.40
+- pkg:nuget/TinyBDD.Extensions.FileBased@0.19.42

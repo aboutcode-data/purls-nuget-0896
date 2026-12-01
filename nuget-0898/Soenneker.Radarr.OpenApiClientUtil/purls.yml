@@ -8,6 +8,8 @@
 - pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@11.0.211
 - pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@11.0.213
 - pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@11.0.219
+- pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@11.0.221
+- pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@11.0.222
 - pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@4.0.109
 - pkg:nuget/Soenneker.Radarr.OpenApiClientUtil@4.0.111

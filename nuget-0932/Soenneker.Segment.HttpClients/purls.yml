@@ -1,4 +1,5 @@
 - pkg:nuget/Soenneker.Segment.HttpClients@11.0.106
+- pkg:nuget/Soenneker.Segment.HttpClients@11.0.118
 - pkg:nuget/Soenneker.Segment.HttpClients@11.0.89
 - pkg:nuget/Soenneker.Segment.HttpClients@11.0.92
 - pkg:nuget/Soenneker.Segment.HttpClients@11.0.93

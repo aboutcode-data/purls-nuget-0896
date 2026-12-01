@@ -114,3 +114,5 @@
 - pkg:nuget/Meshmakers.Common.Metrics@4.1.7
 - pkg:nuget/Meshmakers.Common.Metrics@4.1.8
 - pkg:nuget/Meshmakers.Common.Metrics@4.1.9
+- pkg:nuget/Meshmakers.Common.Metrics@4.3.0
+- pkg:nuget/Meshmakers.Common.Metrics@4.3.1

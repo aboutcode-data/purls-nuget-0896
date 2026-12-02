@@ -95,3 +95,5 @@
 - pkg:nuget/TrelloDotNet@2.1.2
 - pkg:nuget/TrelloDotNet@2.6.0
 - pkg:nuget/TrelloDotNet@2.8.1
+- pkg:nuget/TrelloDotNet@2.8.7
+- pkg:nuget/TrelloDotNet@2.8.8

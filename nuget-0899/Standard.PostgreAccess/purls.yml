@@ -64,3 +64,5 @@
 - pkg:nuget/Standard.PostgreAccess@6.0.5856
 - pkg:nuget/Standard.PostgreAccess@6.0.5863
 - pkg:nuget/Standard.PostgreAccess@6.0.5866
+- pkg:nuget/Standard.PostgreAccess@6.0.5879
+- pkg:nuget/Standard.PostgreAccess@6.0.5880

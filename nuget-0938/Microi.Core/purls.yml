@@ -79,3 +79,5 @@
 - pkg:nuget/Microi.Core@9.2.2
 - pkg:nuget/Microi.Core@9.2.5
 - pkg:nuget/Microi.Core@9.3.5
+- pkg:nuget/Microi.Core@9.3.6
+- pkg:nuget/Microi.Core@9.3.7

@@ -2,3 +2,12 @@
 - pkg:nuget/FclEx.NewRelic@1.0.3
 - pkg:nuget/FclEx.NewRelic@1.0.6
 - pkg:nuget/FclEx.NewRelic@2.2.0
+- pkg:nuget/FclEx.NewRelic@2.2.1
+- pkg:nuget/FclEx.NewRelic@2.2.2
+- pkg:nuget/FclEx.NewRelic@2.2.3
+- pkg:nuget/FclEx.NewRelic@2.3.1
+- pkg:nuget/FclEx.NewRelic@2.3.2
+- pkg:nuget/FclEx.NewRelic@2.3.3
+- pkg:nuget/FclEx.NewRelic@2.4.5
+- pkg:nuget/FclEx.NewRelic@2.4.7
+- pkg:nuget/FclEx.NewRelic@2.4.9

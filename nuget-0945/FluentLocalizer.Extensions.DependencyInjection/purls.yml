@@ -1,0 +1,2 @@
+- pkg:nuget/FluentLocalizer.Extensions.DependencyInjection@0.1.0-alpha
+- pkg:nuget/FluentLocalizer.Extensions.DependencyInjection@1.0.0

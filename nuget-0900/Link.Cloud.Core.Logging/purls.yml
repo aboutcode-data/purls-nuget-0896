@@ -1,3 +1,4 @@
 - pkg:nuget/Link.Cloud.Core.Logging@1.0.20
 - pkg:nuget/Link.Cloud.Core.Logging@1.0.22
 - pkg:nuget/Link.Cloud.Core.Logging@1.0.23
+- pkg:nuget/Link.Cloud.Core.Logging@1.0.28

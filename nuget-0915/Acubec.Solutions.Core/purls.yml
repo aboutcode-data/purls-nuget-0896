@@ -1,5 +1,6 @@
 - pkg:nuget/Acubec.Solutions.Core@1.0.0
 - pkg:nuget/Acubec.Solutions.Core@10.0.0
+- pkg:nuget/Acubec.Solutions.Core@11.0.0
 - pkg:nuget/Acubec.Solutions.Core@3.0.1
 - pkg:nuget/Acubec.Solutions.Core@3.0.10
 - pkg:nuget/Acubec.Solutions.Core@3.0.3

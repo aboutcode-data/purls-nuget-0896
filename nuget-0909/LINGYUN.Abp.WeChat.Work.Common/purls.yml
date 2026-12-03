@@ -1,4 +1,5 @@
 - pkg:nuget/LINGYUN.Abp.WeChat.Work.Common@10.4.0
+- pkg:nuget/LINGYUN.Abp.WeChat.Work.Common@10.7.0
 - pkg:nuget/LINGYUN.Abp.WeChat.Work.Common@8.0.3
 - pkg:nuget/LINGYUN.Abp.WeChat.Work.Common@8.1.0
 - pkg:nuget/LINGYUN.Abp.WeChat.Work.Common@8.1.1

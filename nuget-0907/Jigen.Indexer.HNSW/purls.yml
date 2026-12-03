@@ -1,0 +1,3 @@
+- pkg:nuget/Jigen.Indexer.HNSW@1.0.5
+- pkg:nuget/Jigen.Indexer.HNSW@1.2.1
+- pkg:nuget/Jigen.Indexer.HNSW@2.0.1

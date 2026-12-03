@@ -7,6 +7,7 @@
 - pkg:nuget/APF.Core.Common@10.0.0-Beta-02
 - pkg:nuget/APF.Core.Common@10.0.0.8
 - pkg:nuget/APF.Core.Common@10.0.0.8-Beta-01
+- pkg:nuget/APF.Core.Common@10.0.0.9-Beta-01
 - pkg:nuget/APF.Core.Common@8.0.0.1
 - pkg:nuget/APF.Core.Common@8.0.0.1-Beta-01
 - pkg:nuget/APF.Core.Common@8.0.0.10

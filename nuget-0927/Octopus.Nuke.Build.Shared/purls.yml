@@ -1,0 +1,12 @@
+- pkg:nuget/Octopus.Nuke.Build.Shared@10.1.318
+- pkg:nuget/Octopus.Nuke.Build.Shared@10.1.326
+- pkg:nuget/Octopus.Nuke.Build.Shared@10.1.337
+- pkg:nuget/Octopus.Nuke.Build.Shared@10.1.359
+- pkg:nuget/Octopus.Nuke.Build.Shared@10.1.373
+- pkg:nuget/Octopus.Nuke.Build.Shared@10.1.393
+- pkg:nuget/Octopus.Nuke.Build.Shared@11.0.395
+- pkg:nuget/Octopus.Nuke.Build.Shared@11.0.400
+- pkg:nuget/Octopus.Nuke.Build.Shared@11.0.405
+- pkg:nuget/Octopus.Nuke.Build.Shared@11.0.407
+- pkg:nuget/Octopus.Nuke.Build.Shared@11.0.481
+- pkg:nuget/Octopus.Nuke.Build.Shared@11.0.483

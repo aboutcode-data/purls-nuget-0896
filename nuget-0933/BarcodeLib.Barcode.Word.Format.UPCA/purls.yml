@@ -26,3 +26,5 @@
 - pkg:nuget/BarcodeLib.Barcode.Word.Format.UPCA@8.0.0.30
 - pkg:nuget/BarcodeLib.Barcode.Word.Format.UPCA@8.0.0.31
 - pkg:nuget/BarcodeLib.Barcode.Word.Format.UPCA@8.0.0.41
+- pkg:nuget/BarcodeLib.Barcode.Word.Format.UPCA@8.0.0.43
+- pkg:nuget/BarcodeLib.Barcode.Word.Format.UPCA@8.0.0.46

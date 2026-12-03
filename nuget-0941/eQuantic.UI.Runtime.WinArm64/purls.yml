@@ -8,3 +8,5 @@
 - pkg:nuget/eQuantic.UI.Runtime.WinArm64@0.2.0-preview.53
 - pkg:nuget/eQuantic.UI.Runtime.WinArm64@0.2.0-preview.60
 - pkg:nuget/eQuantic.UI.Runtime.WinArm64@0.2.0-preview.63
+- pkg:nuget/eQuantic.UI.Runtime.WinArm64@0.2.0-preview.69
+- pkg:nuget/eQuantic.UI.Runtime.WinArm64@0.2.0-preview.74

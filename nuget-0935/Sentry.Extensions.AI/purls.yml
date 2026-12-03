@@ -2,3 +2,5 @@
 - pkg:nuget/Sentry.Extensions.AI@6.2.0-alpha.0
 - pkg:nuget/Sentry.Extensions.AI@6.3.0
 - pkg:nuget/Sentry.Extensions.AI@6.3.2
+- pkg:nuget/Sentry.Extensions.AI@7.0.0-rc.2
+- pkg:nuget/Sentry.Extensions.AI@7.0.1

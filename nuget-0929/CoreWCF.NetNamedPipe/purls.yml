@@ -3,3 +3,6 @@
 - pkg:nuget/CoreWCF.NetNamedPipe@1.5.0-preview1
 - pkg:nuget/CoreWCF.NetNamedPipe@1.7.0-preview
 - pkg:nuget/CoreWCF.NetNamedPipe@1.8.0-preview.38
+- pkg:nuget/CoreWCF.NetNamedPipe@1.8.1-preview.1
+- pkg:nuget/CoreWCF.NetNamedPipe@1.9.0
+- pkg:nuget/CoreWCF.NetNamedPipe@1.9.1

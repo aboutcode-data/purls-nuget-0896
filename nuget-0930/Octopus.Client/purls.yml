@@ -453,6 +453,7 @@
 - pkg:nuget/Octopus.Client@3.5.3
 - pkg:nuget/Octopus.Client@3.5.4
 - pkg:nuget/Octopus.Client@3.9.1
+- pkg:nuget/Octopus.Client@30.0.3062
 - pkg:nuget/Octopus.Client@4.0.0
 - pkg:nuget/Octopus.Client@4.0.0-alpha0335
 - pkg:nuget/Octopus.Client@4.0.1

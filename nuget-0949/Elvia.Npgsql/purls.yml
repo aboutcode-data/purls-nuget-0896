@@ -4,3 +4,5 @@
 - pkg:nuget/Elvia.Npgsql@2.0.0
 - pkg:nuget/Elvia.Npgsql@3.0.1-preview.1-11
 - pkg:nuget/Elvia.Npgsql@3.0.1-preview.1-13
+- pkg:nuget/Elvia.Npgsql@4.0.0
+- pkg:nuget/Elvia.Npgsql@4.0.0-preview.1-26

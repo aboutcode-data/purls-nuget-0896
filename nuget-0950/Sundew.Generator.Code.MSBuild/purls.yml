@@ -79,6 +79,7 @@
 - pkg:nuget/Sundew.Generator.Code.MSBuild@3.1.21%2B8295edd21e
 - pkg:nuget/Sundew.Generator.Code.MSBuild@3.1.22%2Bb7c6c8fba5
 - pkg:nuget/Sundew.Generator.Code.MSBuild@3.1.23%2Be682b0e1aa
+- pkg:nuget/Sundew.Generator.Code.MSBuild@3.1.27
 - pkg:nuget/Sundew.Generator.Code.MSBuild@3.1.3
 - pkg:nuget/Sundew.Generator.Code.MSBuild@3.1.4
 - pkg:nuget/Sundew.Generator.Code.MSBuild@3.1.5

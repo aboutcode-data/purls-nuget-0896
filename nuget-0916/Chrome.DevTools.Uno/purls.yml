@@ -1,3 +1,4 @@
 - pkg:nuget/Chrome.DevTools.Uno@0.1.0-preview.19
 - pkg:nuget/Chrome.DevTools.Uno@0.1.0-preview.20
 - pkg:nuget/Chrome.DevTools.Uno@0.1.0-preview.25
+- pkg:nuget/Chrome.DevTools.Uno@0.1.0-preview.31

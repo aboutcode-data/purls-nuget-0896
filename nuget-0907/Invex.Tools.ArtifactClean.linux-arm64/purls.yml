@@ -1,0 +1,10 @@
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@2.1.0-rc.14
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@2.2.0-rc.2
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@2.3.0-rc.2
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@2.3.0-rc.6
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@2.3.0-rc.8
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@3.0.0-rc.26
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@3.1.0
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@3.2.0
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@3.2.0-rc.13
+- pkg:nuget/Invex.Tools.ArtifactClean.linux-arm64@3.2.0-rc.2

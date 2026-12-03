@@ -142,6 +142,8 @@
 - pkg:nuget/Rask.Server@0.23.1-alpha.0.92
 - pkg:nuget/Rask.Server@0.24.1-alpha.0.1152
 - pkg:nuget/Rask.Server@0.24.1-alpha.0.1266
+- pkg:nuget/Rask.Server@0.24.1-alpha.0.1331
+- pkg:nuget/Rask.Server@0.24.1-alpha.0.1387
 - pkg:nuget/Rask.Server@0.24.1-alpha.0.149
 - pkg:nuget/Rask.Server@0.24.1-alpha.0.236
 - pkg:nuget/Rask.Server@0.24.1-alpha.0.489

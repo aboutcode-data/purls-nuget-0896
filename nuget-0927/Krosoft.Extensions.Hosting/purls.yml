@@ -16,6 +16,10 @@
 - pkg:nuget/Krosoft.Extensions.Hosting@2025.8.23.2382
 - pkg:nuget/Krosoft.Extensions.Hosting@2025.9.17.3063
 - pkg:nuget/Krosoft.Extensions.Hosting@2025.9.18.3262
+- pkg:nuget/Krosoft.Extensions.Hosting@2026.10.26.12103
+- pkg:nuget/Krosoft.Extensions.Hosting@2026.11.16.13429
+- pkg:nuget/Krosoft.Extensions.Hosting@2026.11.16.13519
+- pkg:nuget/Krosoft.Extensions.Hosting@2026.11.5.12603
 - pkg:nuget/Krosoft.Extensions.Hosting@2026.3.2.5756
 - pkg:nuget/Krosoft.Extensions.Hosting@2026.3.28.6275
 - pkg:nuget/Krosoft.Extensions.Hosting@2026.4.23.6987

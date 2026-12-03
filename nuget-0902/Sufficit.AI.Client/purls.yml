@@ -49,6 +49,7 @@
 - pkg:nuget/Sufficit.AI.Client@1.26.1124.314
 - pkg:nuget/Sufficit.AI.Client@1.26.1125.2240
 - pkg:nuget/Sufficit.AI.Client@1.26.1125.2250
+- pkg:nuget/Sufficit.AI.Client@1.26.1130.1438
 - pkg:nuget/Sufficit.AI.Client@1.26.722.1920
 - pkg:nuget/Sufficit.AI.Client@1.26.723.1501
 - pkg:nuget/Sufficit.AI.Client@1.26.723.1709

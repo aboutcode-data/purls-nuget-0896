@@ -4,3 +4,6 @@
 - pkg:nuget/Eternet.Mediator.Polly@2.0.23
 - pkg:nuget/Eternet.Mediator.Polly@2.0.24
 - pkg:nuget/Eternet.Mediator.Polly@2.0.26
+- pkg:nuget/Eternet.Mediator.Polly@2.1.10
+- pkg:nuget/Eternet.Mediator.Polly@2.1.12
+- pkg:nuget/Eternet.Mediator.Polly@2.1.18

@@ -1,0 +1,6 @@
+- pkg:nuget/JD.Efcpt.Build.Providers.Abstractions@0.24.0
+- pkg:nuget/JD.Efcpt.Build.Providers.Abstractions@0.25.10
+- pkg:nuget/JD.Efcpt.Build.Providers.Abstractions@0.25.14
+- pkg:nuget/JD.Efcpt.Build.Providers.Abstractions@0.25.21
+- pkg:nuget/JD.Efcpt.Build.Providers.Abstractions@0.25.23
+- pkg:nuget/JD.Efcpt.Build.Providers.Abstractions@0.26.6

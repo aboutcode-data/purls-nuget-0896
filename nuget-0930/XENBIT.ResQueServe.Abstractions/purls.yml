@@ -30,3 +30,11 @@
 - pkg:nuget/XENBIT.ResQueServe.Abstractions@4.0.0.300
 - pkg:nuget/XENBIT.ResQueServe.Abstractions@4.0.0.309
 - pkg:nuget/XENBIT.ResQueServe.Abstractions@4.0.0.310
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.10.0-rc.16
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.10.0-rc.8
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.9.0-rc.1
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.9.0-rc.17
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.9.0-rc.19
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.9.0-rc.20
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.9.0-rc.22
+- pkg:nuget/XENBIT.ResQueServe.Abstractions@4.9.5

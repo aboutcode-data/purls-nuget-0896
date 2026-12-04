@@ -205,3 +205,4 @@
 - pkg:nuget/Saucery.TUnit@1.83.8
 - pkg:nuget/Saucery.TUnit@1.88.3
 - pkg:nuget/Saucery.TUnit@1.9.81
+- pkg:nuget/Saucery.TUnit@1.90.3

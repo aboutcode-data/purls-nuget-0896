@@ -1230,6 +1230,11 @@
 - pkg:nuget/ActualChat.Api.Contracts@2.25.8-alpha-g536c1a75ab
 - pkg:nuget/ActualChat.Api.Contracts@2.25.89-alpha-gea75653d9f
 - pkg:nuget/ActualChat.Api.Contracts@2.26.10-alpha-g80fa01a6fd
+- pkg:nuget/ActualChat.Api.Contracts@2.26.26-alpha-gad9a1cde1e
+- pkg:nuget/ActualChat.Api.Contracts@2.26.29-alpha-gba50c3e92b
+- pkg:nuget/ActualChat.Api.Contracts@2.26.49-alpha-ge7f434f570
+- pkg:nuget/ActualChat.Api.Contracts@2.26.67-alpha-gfe8199b94e
+- pkg:nuget/ActualChat.Api.Contracts@2.26.74-alpha-g115c8aa8f7
 - pkg:nuget/ActualChat.Api.Contracts@2.3.128-alpha-g53b3951fd7
 - pkg:nuget/ActualChat.Api.Contracts@2.3.148-alpha-gf4ecf7b9fe
 - pkg:nuget/ActualChat.Api.Contracts@2.3.2-alpha-ge1556d8a87

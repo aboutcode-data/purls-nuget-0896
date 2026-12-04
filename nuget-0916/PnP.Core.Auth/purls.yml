@@ -1205,6 +1205,8 @@
 - pkg:nuget/PnP.Core.Auth@1.18.8-nightly
 - pkg:nuget/PnP.Core.Auth@1.19.11-nightly
 - pkg:nuget/PnP.Core.Auth@1.19.14-nightly
+- pkg:nuget/PnP.Core.Auth@1.19.17-nightly
+- pkg:nuget/PnP.Core.Auth@1.19.18-nightly
 - pkg:nuget/PnP.Core.Auth@1.19.22-nightly
 - pkg:nuget/PnP.Core.Auth@1.19.25-nightly
 - pkg:nuget/PnP.Core.Auth@1.19.27-nightly

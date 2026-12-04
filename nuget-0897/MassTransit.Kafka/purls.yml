@@ -871,3 +871,6 @@
 - pkg:nuget/MassTransit.Kafka@9.3.0-develop.223
 - pkg:nuget/MassTransit.Kafka@9.3.0-develop.226
 - pkg:nuget/MassTransit.Kafka@9.3.1-develop.246
+- pkg:nuget/MassTransit.Kafka@9.3.1-develop.247
+- pkg:nuget/MassTransit.Kafka@9.3.1-develop.248
+- pkg:nuget/MassTransit.Kafka@9.3.1-develop.249

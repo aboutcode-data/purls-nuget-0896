@@ -773,3 +773,5 @@
 - pkg:nuget/RhinoCommon@9.0.26160.12305-wip
 - pkg:nuget/RhinoCommon@9.0.26209.18303-beta
 - pkg:nuget/RhinoCommon@9.0.26272.12303-beta
+- pkg:nuget/RhinoCommon@9.1.26315.13001
+- pkg:nuget/RhinoCommon@9.2.26335.9001-rc

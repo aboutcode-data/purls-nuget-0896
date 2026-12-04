@@ -289,6 +289,7 @@
 - pkg:nuget/Soenneker.Redis.Suite@11.0.3686
 - pkg:nuget/Soenneker.Redis.Suite@11.0.3693
 - pkg:nuget/Soenneker.Redis.Suite@11.0.3696
+- pkg:nuget/Soenneker.Redis.Suite@11.0.3703
 - pkg:nuget/Soenneker.Redis.Suite@2.0.1
 - pkg:nuget/Soenneker.Redis.Suite@2.0.2
 - pkg:nuget/Soenneker.Redis.Suite@2.0.278

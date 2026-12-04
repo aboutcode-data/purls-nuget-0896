@@ -12,6 +12,9 @@
 - pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@11.0.269
 - pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@11.0.271
 - pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@11.0.275
+- pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@11.0.278
+- pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@11.0.285
+- pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@11.0.287
 - pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Pipedrive.OpenApiClientUtil@4.0.109

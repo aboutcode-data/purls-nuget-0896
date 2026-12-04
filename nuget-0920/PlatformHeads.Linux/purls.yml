@@ -1,0 +1,5 @@
+- pkg:nuget/PlatformHeads.Linux@0.12.0
+- pkg:nuget/PlatformHeads.Linux@0.14.0
+- pkg:nuget/PlatformHeads.Linux@0.17.0
+- pkg:nuget/PlatformHeads.Linux@0.18.0
+- pkg:nuget/PlatformHeads.Linux@0.19.0

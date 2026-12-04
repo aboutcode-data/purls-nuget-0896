@@ -34,6 +34,7 @@
 - pkg:nuget/Pulumi.Gcp@10.3.0-alpha.1794393148
 - pkg:nuget/Pulumi.Gcp@10.3.0-alpha.1794476850
 - pkg:nuget/Pulumi.Gcp@10.6.0-alpha.1795517044
+- pkg:nuget/Pulumi.Gcp@10.7.0-alpha.1796340346
 - pkg:nuget/Pulumi.Gcp@2.0.0-preview
 - pkg:nuget/Pulumi.Gcp@2.1.0-preview
 - pkg:nuget/Pulumi.Gcp@2.1.0-preview-alpha.1576668801%2Bg0d6294dd
@@ -1143,5 +1144,6 @@
 - pkg:nuget/Pulumi.Gcp@9.37.0-alpha.1790810780
 - pkg:nuget/Pulumi.Gcp@9.37.1
 - pkg:nuget/Pulumi.Gcp@9.37.5
+- pkg:nuget/Pulumi.Gcp@9.37.7
 - pkg:nuget/Pulumi.Gcp@9.5.0-alpha.1763075828
 - pkg:nuget/Pulumi.Gcp@9.5.0-alpha.1763103166

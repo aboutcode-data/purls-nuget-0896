@@ -5,3 +5,5 @@
 - pkg:nuget/Msm.Module.Workflow.Infrastructure@1.0.24
 - pkg:nuget/Msm.Module.Workflow.Infrastructure@1.0.25
 - pkg:nuget/Msm.Module.Workflow.Infrastructure@1.0.27
+- pkg:nuget/Msm.Module.Workflow.Infrastructure@1.0.36
+- pkg:nuget/Msm.Module.Workflow.Infrastructure@1.0.37

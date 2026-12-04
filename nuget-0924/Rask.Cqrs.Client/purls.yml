@@ -96,6 +96,10 @@
 - pkg:nuget/Rask.Cqrs.Client@0.24.0
 - pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.1152
 - pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.1331
+- pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.1437
+- pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.1443
+- pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.1499
+- pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.1513
 - pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.236
 - pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.489
 - pkg:nuget/Rask.Cqrs.Client@0.24.1-alpha.0.51

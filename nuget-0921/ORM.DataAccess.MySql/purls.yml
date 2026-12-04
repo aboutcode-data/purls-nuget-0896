@@ -37,3 +37,6 @@
 - pkg:nuget/ORM.DataAccess.MySql@26.4.32
 - pkg:nuget/ORM.DataAccess.MySql@26.4.33
 - pkg:nuget/ORM.DataAccess.MySql@27.0.0
+- pkg:nuget/ORM.DataAccess.MySql@27.0.5
+- pkg:nuget/ORM.DataAccess.MySql@27.0.6
+- pkg:nuget/ORM.DataAccess.MySql@27.0.7

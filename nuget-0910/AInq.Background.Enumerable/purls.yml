@@ -48,3 +48,4 @@
 - pkg:nuget/AInq.Background.Enumerable@5.8.7
 - pkg:nuget/AInq.Background.Enumerable@5.8.8
 - pkg:nuget/AInq.Background.Enumerable@5.8.9
+- pkg:nuget/AInq.Background.Enumerable@6.0.0-rc.1

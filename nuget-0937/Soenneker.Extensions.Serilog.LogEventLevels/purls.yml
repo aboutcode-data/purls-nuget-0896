@@ -1,4 +1,5 @@
 - pkg:nuget/Soenneker.Extensions.Serilog.LogEventLevels@11.0.262
+- pkg:nuget/Soenneker.Extensions.Serilog.LogEventLevels@11.0.268
 - pkg:nuget/Soenneker.Extensions.Serilog.LogEventLevels@3.0.1
 - pkg:nuget/Soenneker.Extensions.Serilog.LogEventLevels@3.0.10
 - pkg:nuget/Soenneker.Extensions.Serilog.LogEventLevels@3.0.100

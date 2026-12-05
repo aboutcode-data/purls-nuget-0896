@@ -6,6 +6,8 @@
 - pkg:nuget/Soenneker.Cloudinary.HttpClients@11.0.172
 - pkg:nuget/Soenneker.Cloudinary.HttpClients@11.0.173
 - pkg:nuget/Soenneker.Cloudinary.HttpClients@11.0.189
+- pkg:nuget/Soenneker.Cloudinary.HttpClients@11.0.197
+- pkg:nuget/Soenneker.Cloudinary.HttpClients@11.0.204
 - pkg:nuget/Soenneker.Cloudinary.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Cloudinary.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Cloudinary.HttpClients@4.0.106

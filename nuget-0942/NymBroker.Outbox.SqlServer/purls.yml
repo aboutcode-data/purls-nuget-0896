@@ -1,0 +1,3 @@
+- pkg:nuget/NymBroker.Outbox.SqlServer@0.24.0
+- pkg:nuget/NymBroker.Outbox.SqlServer@0.26.0
+- pkg:nuget/NymBroker.Outbox.SqlServer@0.27.0

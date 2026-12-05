@@ -113,6 +113,7 @@
 - pkg:nuget/ActualLab.Fusion.EntityFramework.Redis@16.0.52
 - pkg:nuget/ActualLab.Fusion.EntityFramework.Redis@16.1.30
 - pkg:nuget/ActualLab.Fusion.EntityFramework.Redis@16.1.8
+- pkg:nuget/ActualLab.Fusion.EntityFramework.Redis@16.2.11
 - pkg:nuget/ActualLab.Fusion.EntityFramework.Redis@7.0.10
 - pkg:nuget/ActualLab.Fusion.EntityFramework.Redis@7.0.12
 - pkg:nuget/ActualLab.Fusion.EntityFramework.Redis@7.0.13

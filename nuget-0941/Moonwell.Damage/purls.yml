@@ -7,6 +7,7 @@
 - pkg:nuget/Moonwell.Damage@0.20.5
 - pkg:nuget/Moonwell.Damage@0.22.0
 - pkg:nuget/Moonwell.Damage@0.24.0
+- pkg:nuget/Moonwell.Damage@0.29.0
 - pkg:nuget/Moonwell.Damage@0.3.0-preview.1
 - pkg:nuget/Moonwell.Damage@0.3.1
 - pkg:nuget/Moonwell.Damage@0.3.2

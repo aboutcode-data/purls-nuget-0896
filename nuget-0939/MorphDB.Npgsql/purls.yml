@@ -6,4 +6,5 @@
 - pkg:nuget/MorphDB.Npgsql@0.3.1
 - pkg:nuget/MorphDB.Npgsql@0.30.0
 - pkg:nuget/MorphDB.Npgsql@0.34.0
+- pkg:nuget/MorphDB.Npgsql@0.43.0
 - pkg:nuget/MorphDB.Npgsql@0.6.0

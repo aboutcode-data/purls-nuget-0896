@@ -1,5 +1,6 @@
 - pkg:nuget/NlpToolkit-SpellChecker@1.0.0
 - pkg:nuget/NlpToolkit-SpellChecker@1.0.1
+- pkg:nuget/NlpToolkit-SpellChecker@1.0.10
 - pkg:nuget/NlpToolkit-SpellChecker@1.0.2
 - pkg:nuget/NlpToolkit-SpellChecker@1.0.3
 - pkg:nuget/NlpToolkit-SpellChecker@1.0.4

@@ -124,6 +124,7 @@
 - pkg:nuget/python@3.15.0-rc1
 - pkg:nuget/python@3.15.0-rc2
 - pkg:nuget/python@3.15.0-rc3
+- pkg:nuget/python@3.15.3
 - pkg:nuget/python@3.5.2
 - pkg:nuget/python@3.5.2.1
 - pkg:nuget/python@3.5.2.2

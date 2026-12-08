@@ -62,6 +62,7 @@
 - pkg:nuget/Kronikol.ReqNRoll.Core@5.30.3
 - pkg:nuget/Kronikol.ReqNRoll.Core@5.31.2
 - pkg:nuget/Kronikol.ReqNRoll.Core@5.34.1
+- pkg:nuget/Kronikol.ReqNRoll.Core@5.35.2
 - pkg:nuget/Kronikol.ReqNRoll.Core@5.4.2
 - pkg:nuget/Kronikol.ReqNRoll.Core@5.6.0
 - pkg:nuget/Kronikol.ReqNRoll.Core@5.7.3

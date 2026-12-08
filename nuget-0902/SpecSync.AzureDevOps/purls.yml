@@ -240,3 +240,5 @@
 - pkg:nuget/SpecSync.AzureDevOps@5.0.0-pre20250514-1
 - pkg:nuget/SpecSync.AzureDevOps@5.0.0-pre20250821-1
 - pkg:nuget/SpecSync.AzureDevOps@5.0.0-pre20251209-1
+- pkg:nuget/SpecSync.AzureDevOps@5.7.0-pre20261207-2
+- pkg:nuget/SpecSync.AzureDevOps@5.7.0-pre20261207-3

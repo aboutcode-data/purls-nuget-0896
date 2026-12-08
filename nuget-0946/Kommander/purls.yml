@@ -110,6 +110,7 @@
 - pkg:nuget/Kommander@1.0.19
 - pkg:nuget/Kommander@1.0.3
 - pkg:nuget/Kommander@1.16.2
+- pkg:nuget/Kommander@1.16.3
 - pkg:nuget/Kommander@1.2.6
 - pkg:nuget/Kommander@1.2.8
 - pkg:nuget/Kommander@1.4.0

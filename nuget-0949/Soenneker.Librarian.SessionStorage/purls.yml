@@ -34,6 +34,7 @@
 - pkg:nuget/Soenneker.Librarian.SessionStorage@11.0.297
 - pkg:nuget/Soenneker.Librarian.SessionStorage@11.0.305
 - pkg:nuget/Soenneker.Librarian.SessionStorage@11.0.313
+- pkg:nuget/Soenneker.Librarian.SessionStorage@11.0.328
 - pkg:nuget/Soenneker.Librarian.SessionStorage@4.0.100
 - pkg:nuget/Soenneker.Librarian.SessionStorage@4.0.108
 - pkg:nuget/Soenneker.Librarian.SessionStorage@4.0.68

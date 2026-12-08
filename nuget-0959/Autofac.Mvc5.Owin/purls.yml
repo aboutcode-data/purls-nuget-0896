@@ -10,3 +10,4 @@
 - pkg:nuget/Autofac.Mvc5.Owin@5.0.0
 - pkg:nuget/Autofac.Mvc5.Owin@6.0.0
 - pkg:nuget/Autofac.Mvc5.Owin@6.1.0
+- pkg:nuget/Autofac.Mvc5.Owin@7.0.1

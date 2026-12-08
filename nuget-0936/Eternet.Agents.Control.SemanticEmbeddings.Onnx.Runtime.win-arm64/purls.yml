@@ -24,6 +24,7 @@
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@3.0.6
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.0.6
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.0
+- pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.100
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.16
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.17
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.23
@@ -38,3 +39,4 @@
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.81
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.82
 - pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.86
+- pkg:nuget/Eternet.Agents.Control.SemanticEmbeddings.Onnx.Runtime.win-arm64@5.2.96

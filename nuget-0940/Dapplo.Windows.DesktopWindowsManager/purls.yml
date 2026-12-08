@@ -165,5 +165,6 @@
 - pkg:nuget/Dapplo.Windows.DesktopWindowsManager@3.25.2
 - pkg:nuget/Dapplo.Windows.DesktopWindowsManager@3.26.3
 - pkg:nuget/Dapplo.Windows.DesktopWindowsManager@3.33.2
+- pkg:nuget/Dapplo.Windows.DesktopWindowsManager@3.33.7
 - pkg:nuget/Dapplo.Windows.DesktopWindowsManager@3.8.2
 - pkg:nuget/Dapplo.Windows.DesktopWindowsManager@3.9.2

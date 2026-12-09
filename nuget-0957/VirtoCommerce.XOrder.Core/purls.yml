@@ -3,6 +3,7 @@
 - pkg:nuget/VirtoCommerce.XOrder.Core@3.1011.0
 - pkg:nuget/VirtoCommerce.XOrder.Core@3.1015.0
 - pkg:nuget/VirtoCommerce.XOrder.Core@3.1020.0
+- pkg:nuget/VirtoCommerce.XOrder.Core@3.1021.0
 - pkg:nuget/VirtoCommerce.XOrder.Core@3.800.0
 - pkg:nuget/VirtoCommerce.XOrder.Core@3.800.0-alpha.2-vcst-1352
 - pkg:nuget/VirtoCommerce.XOrder.Core@3.800.0-alpha.3-vcst-1352

@@ -27,3 +27,4 @@
 - pkg:nuget/Arbiter.Communication@6.7.0
 - pkg:nuget/Arbiter.Communication@7.0.0-beta.5
 - pkg:nuget/Arbiter.Communication@7.1.0
+- pkg:nuget/Arbiter.Communication@7.1.3

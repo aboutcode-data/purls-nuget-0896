@@ -178,6 +178,7 @@
 - pkg:nuget/Beep.DAL.Core@1.1.1-build.6
 - pkg:nuget/Beep.DAL.Core@1.1.1-build.61
 - pkg:nuget/Beep.DAL.Core@1.1.1-build.62
+- pkg:nuget/Beep.DAL.Core@1.1.1-build.623
 - pkg:nuget/Beep.DAL.Core@1.1.1-build.63
 - pkg:nuget/Beep.DAL.Core@1.1.1-build.64
 - pkg:nuget/Beep.DAL.Core@1.1.1-build.7

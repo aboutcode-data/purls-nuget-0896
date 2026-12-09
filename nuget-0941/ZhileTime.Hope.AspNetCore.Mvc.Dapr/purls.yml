@@ -19,6 +19,7 @@
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr@11.0.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr@12.1.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr@13.1.0
+- pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr@14.0.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr@2.1.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr@2.2.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr@2.2.1

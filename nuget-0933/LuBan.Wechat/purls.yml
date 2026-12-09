@@ -1,4 +1,6 @@
 - pkg:nuget/LuBan.Wechat@2026.11.2.1
+- pkg:nuget/LuBan.Wechat@2026.12.8.3
+- pkg:nuget/LuBan.Wechat@2026.12.9.1
 - pkg:nuget/LuBan.Wechat@2026.7.23.1
 - pkg:nuget/LuBan.Wechat@2026.8.12.1
 - pkg:nuget/LuBan.Wechat@2026.8.201

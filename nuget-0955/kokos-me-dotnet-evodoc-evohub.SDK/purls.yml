@@ -5,6 +5,7 @@
 - pkg:nuget/kokos-me-dotnet-evodoc-evohub.SDK@2.3.1-dev-0
 - pkg:nuget/kokos-me-dotnet-evodoc-evohub.SDK@2.3.1-dev-2
 - pkg:nuget/kokos-me-dotnet-evodoc-evohub.SDK@2.3.4
+- pkg:nuget/kokos-me-dotnet-evodoc-evohub.SDK@2.4.0
 - pkg:nuget/kokos-me-dotnet-evodoc-evohub.SDK@2026.2.13
 - pkg:nuget/kokos-me-dotnet-evodoc-evohub.SDK@2026.2.9
 - pkg:nuget/kokos-me-dotnet-evodoc-evohub.SDK@2026.3.3.1

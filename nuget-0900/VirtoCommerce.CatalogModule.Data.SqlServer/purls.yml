@@ -15,6 +15,7 @@
 - pkg:nuget/VirtoCommerce.CatalogModule.Data.SqlServer@3.1051.0
 - pkg:nuget/VirtoCommerce.CatalogModule.Data.SqlServer@3.1056.0
 - pkg:nuget/VirtoCommerce.CatalogModule.Data.SqlServer@3.1057.0
+- pkg:nuget/VirtoCommerce.CatalogModule.Data.SqlServer@3.1058.0
 - pkg:nuget/VirtoCommerce.CatalogModule.Data.SqlServer@3.1058.0-alpha.2667-vcst-6920-catalog-manager-toolset
 - pkg:nuget/VirtoCommerce.CatalogModule.Data.SqlServer@3.256.0
 - pkg:nuget/VirtoCommerce.CatalogModule.Data.SqlServer@3.256.0-alpha.2065

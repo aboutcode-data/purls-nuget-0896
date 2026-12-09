@@ -242,6 +242,9 @@
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.48.4615-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.48.4624-glob-generated
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.48.4637-pull-419-merge
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.49.4650-mirror-folders
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.49.4657-test-run-speed
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.50.4668-fixed-newline-g
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3373-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3376-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3377

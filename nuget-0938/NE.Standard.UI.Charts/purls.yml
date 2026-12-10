@@ -11,6 +11,8 @@
 - pkg:nuget/NE.Standard.UI.Charts@2.14.0
 - pkg:nuget/NE.Standard.UI.Charts@2.15.2
 - pkg:nuget/NE.Standard.UI.Charts@2.16.0
+- pkg:nuget/NE.Standard.UI.Charts@2.17.3
+- pkg:nuget/NE.Standard.UI.Charts@2.18.0
 - pkg:nuget/NE.Standard.UI.Charts@2.2.0
 - pkg:nuget/NE.Standard.UI.Charts@2.2.1
 - pkg:nuget/NE.Standard.UI.Charts@2.3.0

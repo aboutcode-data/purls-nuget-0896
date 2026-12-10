@@ -1060,3 +1060,4 @@
 - pkg:nuget/AWSSDK.CodeStarNotifications@4.0.101.1
 - pkg:nuget/AWSSDK.CodeStarNotifications@4.0.101.2
 - pkg:nuget/AWSSDK.CodeStarNotifications@4.0.2.5
+- pkg:nuget/AWSSDK.CodeStarNotifications@4.1.0.5

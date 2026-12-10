@@ -5,6 +5,9 @@
 - pkg:nuget/Soenneker.Firecrawl.HttpClients@11.0.197
 - pkg:nuget/Soenneker.Firecrawl.HttpClients@11.0.200
 - pkg:nuget/Soenneker.Firecrawl.HttpClients@11.0.206
+- pkg:nuget/Soenneker.Firecrawl.HttpClients@11.0.209
+- pkg:nuget/Soenneker.Firecrawl.HttpClients@11.0.210
+- pkg:nuget/Soenneker.Firecrawl.HttpClients@11.0.214
 - pkg:nuget/Soenneker.Firecrawl.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Firecrawl.HttpClients@4.0.109
 - pkg:nuget/Soenneker.Firecrawl.HttpClients@4.0.114

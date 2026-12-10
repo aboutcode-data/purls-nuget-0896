@@ -144,6 +144,8 @@
 - pkg:nuget/KeyPayV2@3.0.0.114
 - pkg:nuget/KeyPayV2@3.0.0.1146
 - pkg:nuget/KeyPayV2@3.0.0.115
+- pkg:nuget/KeyPayV2@3.0.0.1152
+- pkg:nuget/KeyPayV2@3.0.0.1153
 - pkg:nuget/KeyPayV2@3.0.0.116
 - pkg:nuget/KeyPayV2@3.0.0.117
 - pkg:nuget/KeyPayV2@3.0.0.118

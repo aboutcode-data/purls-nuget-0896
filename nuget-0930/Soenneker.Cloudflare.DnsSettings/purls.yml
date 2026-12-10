@@ -13,6 +13,8 @@
 - pkg:nuget/Soenneker.Cloudflare.DnsSettings@11.0.632
 - pkg:nuget/Soenneker.Cloudflare.DnsSettings@11.0.634
 - pkg:nuget/Soenneker.Cloudflare.DnsSettings@11.0.637
+- pkg:nuget/Soenneker.Cloudflare.DnsSettings@11.0.642
+- pkg:nuget/Soenneker.Cloudflare.DnsSettings@11.0.644
 - pkg:nuget/Soenneker.Cloudflare.DnsSettings@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.DnsSettings@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.DnsSettings@3.0.100

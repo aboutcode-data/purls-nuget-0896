@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.Canva.HttpClients@11.0.123
 - pkg:nuget/Soenneker.Canva.HttpClients@11.0.125
 - pkg:nuget/Soenneker.Canva.HttpClients@11.0.127
+- pkg:nuget/Soenneker.Canva.HttpClients@11.0.131
 - pkg:nuget/Soenneker.Canva.HttpClients@11.0.90
 - pkg:nuget/Soenneker.Canva.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Canva.HttpClients@4.0.13

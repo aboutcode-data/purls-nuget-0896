@@ -11,3 +11,4 @@
 - pkg:nuget/AWSSDK.SageMakerRuntimeHTTP2@4.0.100.4
 - pkg:nuget/AWSSDK.SageMakerRuntimeHTTP2@4.0.100.5
 - pkg:nuget/AWSSDK.SageMakerRuntimeHTTP2@4.0.100.8
+- pkg:nuget/AWSSDK.SageMakerRuntimeHTTP2@4.1.0.5

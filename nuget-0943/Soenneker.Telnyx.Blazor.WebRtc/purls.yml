@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.1021
 - pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.1022
 - pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.1028
+- pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.1035
+- pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.1042
+- pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.1043
 - pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.865
 - pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.870
 - pkg:nuget/Soenneker.Telnyx.Blazor.WebRtc@11.0.875

@@ -5,6 +5,8 @@
 - pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.123
 - pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.127
 - pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.128
+- pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.132
+- pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.139
 - pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.89
 - pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.91
 - pkg:nuget/Soenneker.Polymarket.HttpClients@11.0.92

@@ -1,3 +1,4 @@
+- pkg:nuget/LiteBus.Auditing.Anchors.AzureBlob@8.0.0
 - pkg:nuget/LiteBus.Auditing.Anchors.AzureBlob@8.0.0-preview.3
 - pkg:nuget/LiteBus.Auditing.Anchors.AzureBlob@8.0.0-preview.7
 - pkg:nuget/LiteBus.Auditing.Anchors.AzureBlob@8.0.0-preview.8

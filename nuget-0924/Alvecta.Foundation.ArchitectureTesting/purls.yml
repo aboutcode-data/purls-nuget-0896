@@ -3,6 +3,7 @@
 - pkg:nuget/Alvecta.Foundation.ArchitectureTesting@10.4.105
 - pkg:nuget/Alvecta.Foundation.ArchitectureTesting@11.1.107
 - pkg:nuget/Alvecta.Foundation.ArchitectureTesting@11.2.108
+- pkg:nuget/Alvecta.Foundation.ArchitectureTesting@11.4.110
 - pkg:nuget/Alvecta.Foundation.ArchitectureTesting@2.4.31
 - pkg:nuget/Alvecta.Foundation.ArchitectureTesting@5.0.48
 - pkg:nuget/Alvecta.Foundation.ArchitectureTesting@5.0.49

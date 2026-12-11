@@ -1,3 +1,4 @@
 - pkg:nuget/BlazorFeatures.Base.Client@1.1.4
 - pkg:nuget/BlazorFeatures.Base.Client@1.2.0
 - pkg:nuget/BlazorFeatures.Base.Client@1.2.2
+- pkg:nuget/BlazorFeatures.Base.Client@3.1.0

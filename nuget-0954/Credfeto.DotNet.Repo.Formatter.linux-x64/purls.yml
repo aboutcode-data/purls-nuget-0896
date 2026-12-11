@@ -255,6 +255,14 @@
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.51.4705-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.51.4711-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.51.4712-source-missing
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.51.4722-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.51.4723-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.51.4724-https-clone-ext
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.51.4726-consoleappframe
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.52.4731-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.52.4732-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.52.4741-update-funfair
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.52.4742-pull-426-merge
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3373-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3376-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3377

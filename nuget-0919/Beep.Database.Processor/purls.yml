@@ -26,6 +26,7 @@
 - pkg:nuget/Beep.Database.Processor@1.0.9-build.229
 - pkg:nuget/Beep.Database.Processor@1.0.9-build.250
 - pkg:nuget/Beep.Database.Processor@1.0.9-build.251
+- pkg:nuget/Beep.Database.Processor@1.0.9-build.254
 - pkg:nuget/Beep.Database.Processor@1.0.9-build.32
 - pkg:nuget/Beep.Database.Processor@1.0.9-build.33
 - pkg:nuget/Beep.Database.Processor@1.0.9-build.34

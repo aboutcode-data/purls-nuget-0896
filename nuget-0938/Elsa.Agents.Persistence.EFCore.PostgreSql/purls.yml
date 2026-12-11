@@ -1,4 +1,5 @@
 - pkg:nuget/Elsa.Agents.Persistence.EFCore.PostgreSql@3.10.2
+- pkg:nuget/Elsa.Agents.Persistence.EFCore.PostgreSql@3.11.1
 - pkg:nuget/Elsa.Agents.Persistence.EFCore.PostgreSql@3.4.0
 - pkg:nuget/Elsa.Agents.Persistence.EFCore.PostgreSql@3.5.0
 - pkg:nuget/Elsa.Agents.Persistence.EFCore.PostgreSql@3.5.0-rc1

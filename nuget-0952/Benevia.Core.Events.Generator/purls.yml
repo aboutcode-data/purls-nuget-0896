@@ -112,6 +112,7 @@
 - pkg:nuget/Benevia.Core.Events.Generator@0.10.5-ci.850
 - pkg:nuget/Benevia.Core.Events.Generator@0.10.5-ci.851
 - pkg:nuget/Benevia.Core.Events.Generator@0.10.5-ci.852
+- pkg:nuget/Benevia.Core.Events.Generator@0.10.5-ci.871
 - pkg:nuget/Benevia.Core.Events.Generator@0.8.1
 - pkg:nuget/Benevia.Core.Events.Generator@0.8.1-ci.12
 - pkg:nuget/Benevia.Core.Events.Generator@0.8.3

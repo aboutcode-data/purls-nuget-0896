@@ -1,5 +1,7 @@
 - pkg:nuget/Soenneker.Maui.Firebase.Crashlytics@11.0.316
 - pkg:nuget/Soenneker.Maui.Firebase.Crashlytics@11.0.321
+- pkg:nuget/Soenneker.Maui.Firebase.Crashlytics@11.0.332
+- pkg:nuget/Soenneker.Maui.Firebase.Crashlytics@11.0.333
 - pkg:nuget/Soenneker.Maui.Firebase.Crashlytics@3.0.10
 - pkg:nuget/Soenneker.Maui.Firebase.Crashlytics@3.0.100
 - pkg:nuget/Soenneker.Maui.Firebase.Crashlytics@3.0.101

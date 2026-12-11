@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Ollama@11.0.694
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Ollama@11.0.698
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Ollama@11.0.700
+- pkg:nuget/Soenneker.SemanticKernel.Pool.Ollama@11.0.714
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Ollama@3.0.1
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Ollama@3.0.10
 - pkg:nuget/Soenneker.SemanticKernel.Pool.Ollama@3.0.100

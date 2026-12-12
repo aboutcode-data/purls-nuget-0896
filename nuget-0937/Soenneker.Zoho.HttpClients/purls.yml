@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.Zoho.HttpClients@11.0.248
 - pkg:nuget/Soenneker.Zoho.HttpClients@11.0.255
 - pkg:nuget/Soenneker.Zoho.HttpClients@11.0.256
+- pkg:nuget/Soenneker.Zoho.HttpClients@11.0.257
 - pkg:nuget/Soenneker.Zoho.HttpClients@4.0.1
 - pkg:nuget/Soenneker.Zoho.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Zoho.HttpClients@4.0.119

@@ -44,6 +44,8 @@
 - pkg:nuget/Soenneker.Quark.Suite@11.0.1851
 - pkg:nuget/Soenneker.Quark.Suite@11.0.1853
 - pkg:nuget/Soenneker.Quark.Suite@11.0.1879
+- pkg:nuget/Soenneker.Quark.Suite@11.0.1880
+- pkg:nuget/Soenneker.Quark.Suite@11.0.1882
 - pkg:nuget/Soenneker.Quark.Suite@3.0.1
 - pkg:nuget/Soenneker.Quark.Suite@3.0.10
 - pkg:nuget/Soenneker.Quark.Suite@3.0.100

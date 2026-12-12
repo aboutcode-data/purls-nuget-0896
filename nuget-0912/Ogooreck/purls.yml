@@ -1,6 +1,7 @@
 - pkg:nuget/Ogooreck@0.1.0
 - pkg:nuget/Ogooreck@0.1.1
 - pkg:nuget/Ogooreck@0.1.2
+- pkg:nuget/Ogooreck@0.10.0
 - pkg:nuget/Ogooreck@0.2.0
 - pkg:nuget/Ogooreck@0.2.1
 - pkg:nuget/Ogooreck@0.3.0
@@ -14,3 +15,7 @@
 - pkg:nuget/Ogooreck@0.8.0-rc.2
 - pkg:nuget/Ogooreck@0.8.1
 - pkg:nuget/Ogooreck@0.8.2
+- pkg:nuget/Ogooreck@1.1.0
+- pkg:nuget/Ogooreck@1.4.0
+- pkg:nuget/Ogooreck@1.6.4
+- pkg:nuget/Ogooreck@1.8.0

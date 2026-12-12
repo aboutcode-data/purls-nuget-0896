@@ -344,6 +344,8 @@
 - pkg:nuget/DotNetCore.Logging@20.23.0
 - pkg:nuget/DotNetCore.Logging@20.26.0
 - pkg:nuget/DotNetCore.Logging@20.27.0
+- pkg:nuget/DotNetCore.Logging@21.0.0
+- pkg:nuget/DotNetCore.Logging@21.1.0
 - pkg:nuget/DotNetCore.Logging@3.0.0
 - pkg:nuget/DotNetCore.Logging@5.0.0
 - pkg:nuget/DotNetCore.Logging@5.2.0

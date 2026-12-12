@@ -6,6 +6,7 @@
 - pkg:nuget/NewHeap.Platform.AI.Common@4.0.0
 - pkg:nuget/NewHeap.Platform.AI.Common@4.1.0
 - pkg:nuget/NewHeap.Platform.AI.Common@4.3.1
+- pkg:nuget/NewHeap.Platform.AI.Common@41.1.0
 - pkg:nuget/NewHeap.Platform.AI.Common@7.0.0
 - pkg:nuget/NewHeap.Platform.AI.Common@7.1.0
 - pkg:nuget/NewHeap.Platform.AI.Common@7.2.0

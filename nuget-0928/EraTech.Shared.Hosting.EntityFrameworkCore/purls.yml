@@ -63,3 +63,4 @@
 - pkg:nuget/EraTech.Shared.Hosting.EntityFrameworkCore@2.2.39
 - pkg:nuget/EraTech.Shared.Hosting.EntityFrameworkCore@2.2.45
 - pkg:nuget/EraTech.Shared.Hosting.EntityFrameworkCore@2.2.6
+- pkg:nuget/EraTech.Shared.Hosting.EntityFrameworkCore@2.4.1

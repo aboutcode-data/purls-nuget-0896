@@ -24,3 +24,5 @@
 - pkg:nuget/IF.APM.Orchestration.Messages@3.80.2
 - pkg:nuget/IF.APM.Orchestration.Messages@3.93.0
 - pkg:nuget/IF.APM.Orchestration.Messages@3.96.0
+- pkg:nuget/IF.APM.Orchestration.Messages@4.0.30
+- pkg:nuget/IF.APM.Orchestration.Messages@4.0.31

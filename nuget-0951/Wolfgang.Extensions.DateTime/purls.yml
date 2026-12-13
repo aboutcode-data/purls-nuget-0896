@@ -1,2 +1,4 @@
 - pkg:nuget/Wolfgang.Extensions.DateTime@1.1.0
 - pkg:nuget/Wolfgang.Extensions.DateTime@1.2.0
+- pkg:nuget/Wolfgang.Extensions.DateTime@1.4.0
+- pkg:nuget/Wolfgang.Extensions.DateTime@1.4.1

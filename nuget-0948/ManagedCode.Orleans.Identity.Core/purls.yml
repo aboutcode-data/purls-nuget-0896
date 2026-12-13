@@ -1,4 +1,5 @@
 - pkg:nuget/ManagedCode.Orleans.Identity.Core@10.0.3
+- pkg:nuget/ManagedCode.Orleans.Identity.Core@10.4.8
 - pkg:nuget/ManagedCode.Orleans.Identity.Core@7.0.1
 - pkg:nuget/ManagedCode.Orleans.Identity.Core@7.0.2
 - pkg:nuget/ManagedCode.Orleans.Identity.Core@7.0.3

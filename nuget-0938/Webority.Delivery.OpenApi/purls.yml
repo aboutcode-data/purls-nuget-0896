@@ -10,3 +10,7 @@
 - pkg:nuget/Webority.Delivery.OpenApi@0.70.1
 - pkg:nuget/Webority.Delivery.OpenApi@0.70.3
 - pkg:nuget/Webority.Delivery.OpenApi@0.71.0
+- pkg:nuget/Webority.Delivery.OpenApi@0.72.1
+- pkg:nuget/Webority.Delivery.OpenApi@0.82.0
+- pkg:nuget/Webority.Delivery.OpenApi@0.83.0
+- pkg:nuget/Webority.Delivery.OpenApi@0.85.0

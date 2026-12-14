@@ -103,6 +103,7 @@
 - pkg:nuget/Sundew.Base.Reporting@15.0.0-u20250615-144205-ci%2B57fd63dfa2
 - pkg:nuget/Sundew.Base.Reporting@15.0.0-u20250815-095250-ci%2B11b8f3e18b
 - pkg:nuget/Sundew.Base.Reporting@18.0.0%2B2e8991d6c7
+- pkg:nuget/Sundew.Base.Reporting@18.0.1-u20261213-154436-ci%2B2d8d813c1c
 - pkg:nuget/Sundew.Base.Reporting@7.0.0
 - pkg:nuget/Sundew.Base.Reporting@7.0.1
 - pkg:nuget/Sundew.Base.Reporting@7.0.2

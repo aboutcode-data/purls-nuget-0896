@@ -251,6 +251,8 @@
 - pkg:nuget/Soenneker.Blob.Upload@11.0.3387
 - pkg:nuget/Soenneker.Blob.Upload@11.0.3389
 - pkg:nuget/Soenneker.Blob.Upload@11.0.3395
+- pkg:nuget/Soenneker.Blob.Upload@11.0.3413
+- pkg:nuget/Soenneker.Blob.Upload@11.0.3414
 - pkg:nuget/Soenneker.Blob.Upload@2.0.1
 - pkg:nuget/Soenneker.Blob.Upload@2.0.2
 - pkg:nuget/Soenneker.Blob.Upload@2.0.241

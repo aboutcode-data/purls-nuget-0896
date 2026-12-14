@@ -591,6 +591,8 @@
 - pkg:nuget/Mutagen.Bethesda.Kernel@0.54.0-alpha.8
 - pkg:nuget/Mutagen.Bethesda.Kernel@0.54.0-alpha.83
 - pkg:nuget/Mutagen.Bethesda.Kernel@0.54.0-alpha.90
+- pkg:nuget/Mutagen.Bethesda.Kernel@0.55.0-alpha.190
+- pkg:nuget/Mutagen.Bethesda.Kernel@0.55.0-alpha.191
 - pkg:nuget/Mutagen.Bethesda.Kernel@0.55.0-alpha.4
 - pkg:nuget/Mutagen.Bethesda.Kernel@2.8.1-prerelease001
 - pkg:nuget/Mutagen.Bethesda.Kernel@2.8.1-prerelease002

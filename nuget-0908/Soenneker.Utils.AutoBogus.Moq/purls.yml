@@ -5,6 +5,9 @@
 - pkg:nuget/Soenneker.Utils.AutoBogus.Moq@11.0.882
 - pkg:nuget/Soenneker.Utils.AutoBogus.Moq@11.0.883
 - pkg:nuget/Soenneker.Utils.AutoBogus.Moq@11.0.890
+- pkg:nuget/Soenneker.Utils.AutoBogus.Moq@11.0.903
+- pkg:nuget/Soenneker.Utils.AutoBogus.Moq@11.0.906
+- pkg:nuget/Soenneker.Utils.AutoBogus.Moq@11.0.907
 - pkg:nuget/Soenneker.Utils.AutoBogus.Moq@2.1.1
 - pkg:nuget/Soenneker.Utils.AutoBogus.Moq@2.1.10
 - pkg:nuget/Soenneker.Utils.AutoBogus.Moq@2.1.100

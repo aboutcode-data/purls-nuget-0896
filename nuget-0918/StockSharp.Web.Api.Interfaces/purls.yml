@@ -77,6 +77,7 @@
 - pkg:nuget/StockSharp.Web.Api.Interfaces@5.0.182
 - pkg:nuget/StockSharp.Web.Api.Interfaces@5.0.188
 - pkg:nuget/StockSharp.Web.Api.Interfaces@5.0.19
+- pkg:nuget/StockSharp.Web.Api.Interfaces@5.0.190
 - pkg:nuget/StockSharp.Web.Api.Interfaces@5.0.20
 - pkg:nuget/StockSharp.Web.Api.Interfaces@5.0.21
 - pkg:nuget/StockSharp.Web.Api.Interfaces@5.0.22

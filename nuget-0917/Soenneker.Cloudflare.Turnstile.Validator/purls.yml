@@ -21,6 +21,8 @@
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@11.0.3611
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@11.0.3618
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@11.0.3625
+- pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@11.0.3633
+- pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@11.0.3640
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@2.1.1
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@2.1.10
 - pkg:nuget/Soenneker.Cloudflare.Turnstile.Validator@2.1.100

@@ -24,4 +24,5 @@
 - pkg:nuget/MyIdentity@5.0.1
 - pkg:nuget/MyIdentity@5.17.0
 - pkg:nuget/MyIdentity@5.18.0
+- pkg:nuget/MyIdentity@5.19.0
 - pkg:nuget/MyIdentity@5.9.0

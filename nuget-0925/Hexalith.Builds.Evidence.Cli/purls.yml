@@ -14,6 +14,9 @@
 - pkg:nuget/Hexalith.Builds.Evidence.Cli@6.11.3
 - pkg:nuget/Hexalith.Builds.Evidence.Cli@6.15.1
 - pkg:nuget/Hexalith.Builds.Evidence.Cli@6.16.2
+- pkg:nuget/Hexalith.Builds.Evidence.Cli@6.17.2
+- pkg:nuget/Hexalith.Builds.Evidence.Cli@6.17.5
+- pkg:nuget/Hexalith.Builds.Evidence.Cli@6.17.6
 - pkg:nuget/Hexalith.Builds.Evidence.Cli@6.3.2
 - pkg:nuget/Hexalith.Builds.Evidence.Cli@6.3.4
 - pkg:nuget/Hexalith.Builds.Evidence.Cli@6.4.0

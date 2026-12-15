@@ -90,6 +90,7 @@
 - pkg:nuget/Jumoo.TranslationManager.Shared@16.0.2
 - pkg:nuget/Jumoo.TranslationManager.Shared@16.0.3
 - pkg:nuget/Jumoo.TranslationManager.Shared@16.1.0
+- pkg:nuget/Jumoo.TranslationManager.Shared@17.13.0
 - pkg:nuget/Jumoo.TranslationManager.Shared@17.2.1
 - pkg:nuget/Jumoo.TranslationManager.Shared@17.2.4
 - pkg:nuget/Jumoo.TranslationManager.Shared@17.5.3
@@ -101,6 +102,7 @@
 - pkg:nuget/Jumoo.TranslationManager.Shared@18.3.0
 - pkg:nuget/Jumoo.TranslationManager.Shared@18.4.0
 - pkg:nuget/Jumoo.TranslationManager.Shared@18.5.0
+- pkg:nuget/Jumoo.TranslationManager.Shared@18.7.0
 - pkg:nuget/Jumoo.TranslationManager.Shared@19.0.0-beta01
 - pkg:nuget/Jumoo.TranslationManager.Shared@9.0.0
 - pkg:nuget/Jumoo.TranslationManager.Shared@9.0.0-beta002

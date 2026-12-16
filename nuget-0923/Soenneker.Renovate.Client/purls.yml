@@ -10,6 +10,8 @@
 - pkg:nuget/Soenneker.Renovate.Client@11.0.1617
 - pkg:nuget/Soenneker.Renovate.Client@11.0.1626
 - pkg:nuget/Soenneker.Renovate.Client@11.0.1630
+- pkg:nuget/Soenneker.Renovate.Client@11.0.1637
+- pkg:nuget/Soenneker.Renovate.Client@11.0.1638
 - pkg:nuget/Soenneker.Renovate.Client@2.1.1
 - pkg:nuget/Soenneker.Renovate.Client@2.1.10
 - pkg:nuget/Soenneker.Renovate.Client@2.1.100

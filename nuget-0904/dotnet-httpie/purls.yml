@@ -45,6 +45,7 @@
 - pkg:nuget/dotnet-httpie@0.15.0
 - pkg:nuget/dotnet-httpie@0.15.0-preview-20250916-052534
 - pkg:nuget/dotnet-httpie@0.17.1-preview-20260611-020006
+- pkg:nuget/dotnet-httpie@0.17.3
 - pkg:nuget/dotnet-httpie@0.2.0
 - pkg:nuget/dotnet-httpie@0.2.0-preview-20220105-005800
 - pkg:nuget/dotnet-httpie@0.3.0

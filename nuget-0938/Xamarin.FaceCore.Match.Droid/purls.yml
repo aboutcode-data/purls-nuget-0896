@@ -68,3 +68,4 @@
 - pkg:nuget/Xamarin.FaceCore.Match.Droid@8.5.859-rc
 - pkg:nuget/Xamarin.FaceCore.Match.Droid@8.5.869-rc
 - pkg:nuget/Xamarin.FaceCore.Match.Droid@8.5.888
+- pkg:nuget/Xamarin.FaceCore.Match.Droid@8.6.900-rc

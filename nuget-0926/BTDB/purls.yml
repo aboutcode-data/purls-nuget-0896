@@ -342,6 +342,7 @@
 - pkg:nuget/BTDB@35.8.0
 - pkg:nuget/BTDB@36.14.0
 - pkg:nuget/BTDB@36.16.1
+- pkg:nuget/BTDB@36.17.0
 - pkg:nuget/BTDB@4.0.0
 - pkg:nuget/BTDB@4.0.1
 - pkg:nuget/BTDB@5.0.0

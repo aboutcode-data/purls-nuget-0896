@@ -731,4 +731,5 @@
 - pkg:nuget/Uno.Extensions.Localization@8.0.1
 - pkg:nuget/Uno.Extensions.Localization@8.1.0-dev.110
 - pkg:nuget/Uno.Extensions.Localization@8.1.0-dev.12
+- pkg:nuget/Uno.Extensions.Localization@8.1.0-dev.162
 - pkg:nuget/Uno.Extensions.Localization@8.1.0-dev.82

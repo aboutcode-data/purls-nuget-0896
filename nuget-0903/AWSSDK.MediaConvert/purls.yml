@@ -1260,3 +1260,4 @@
 - pkg:nuget/AWSSDK.MediaConvert@4.0.8.5
 - pkg:nuget/AWSSDK.MediaConvert@4.1.0
 - pkg:nuget/AWSSDK.MediaConvert@4.1.1.3
+- pkg:nuget/AWSSDK.MediaConvert@4.1.100

@@ -295,6 +295,8 @@
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.54.4855-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.54.4856-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.54.4857-consoleappframe
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.54.4860-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.54.4861-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3373-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3376-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter.linux-x64@1.5.6.3377

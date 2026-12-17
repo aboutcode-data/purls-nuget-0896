@@ -5,3 +5,4 @@
 - pkg:nuget/Soenneker.Jira.OpenApiClient@11.0.27
 - pkg:nuget/Soenneker.Jira.OpenApiClient@11.0.29
 - pkg:nuget/Soenneker.Jira.OpenApiClient@11.0.43
+- pkg:nuget/Soenneker.Jira.OpenApiClient@11.0.44

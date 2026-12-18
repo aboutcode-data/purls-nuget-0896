@@ -51,8 +51,10 @@
 - pkg:nuget/Dynamicweb.LoadBalancing@10.27.8
 - pkg:nuget/Dynamicweb.LoadBalancing@10.28.10
 - pkg:nuget/Dynamicweb.LoadBalancing@10.28.16
+- pkg:nuget/Dynamicweb.LoadBalancing@10.28.19
 - pkg:nuget/Dynamicweb.LoadBalancing@10.28.8
 - pkg:nuget/Dynamicweb.LoadBalancing@10.29.16
+- pkg:nuget/Dynamicweb.LoadBalancing@10.29.17
 - pkg:nuget/Dynamicweb.LoadBalancing@10.29.3-PreRelease
 - pkg:nuget/Dynamicweb.LoadBalancing@10.29.8
 - pkg:nuget/Dynamicweb.LoadBalancing@10.30.4

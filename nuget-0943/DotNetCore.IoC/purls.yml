@@ -345,6 +345,7 @@
 - pkg:nuget/DotNetCore.IoC@20.27.0
 - pkg:nuget/DotNetCore.IoC@21.0.0
 - pkg:nuget/DotNetCore.IoC@21.1.0
+- pkg:nuget/DotNetCore.IoC@22.0.0
 - pkg:nuget/DotNetCore.IoC@5.6.0
 - pkg:nuget/DotNetCore.IoC@5.7.0
 - pkg:nuget/DotNetCore.IoC@5.8.0

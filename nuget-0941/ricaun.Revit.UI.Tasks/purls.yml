@@ -3,3 +3,4 @@
 - pkg:nuget/ricaun.Revit.UI.Tasks@1.0.0-alpha.1
 - pkg:nuget/ricaun.Revit.UI.Tasks@1.0.0-beta
 - pkg:nuget/ricaun.Revit.UI.Tasks@1.0.0-rc
+- pkg:nuget/ricaun.Revit.UI.Tasks@1.0.2-alpha

@@ -51,6 +51,8 @@
 - pkg:nuget/MeetKai.MKA1@0.28.14
 - pkg:nuget/MeetKai.MKA1@0.28.16
 - pkg:nuget/MeetKai.MKA1@0.28.2
+- pkg:nuget/MeetKai.MKA1@0.29.0
+- pkg:nuget/MeetKai.MKA1@0.30.0
 - pkg:nuget/MeetKai.MKA1@0.4.32
 - pkg:nuget/MeetKai.MKA1@0.4.36
 - pkg:nuget/MeetKai.MKA1@0.4.37

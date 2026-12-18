@@ -244,3 +244,4 @@
 - pkg:nuget/AWSSDK.SocialMessaging@4.0.7.3
 - pkg:nuget/AWSSDK.SocialMessaging@4.0.7.8
 - pkg:nuget/AWSSDK.SocialMessaging@4.1.100
+- pkg:nuget/AWSSDK.SocialMessaging@4.1.100.1

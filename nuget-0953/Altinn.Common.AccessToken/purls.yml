@@ -52,4 +52,5 @@
 - pkg:nuget/Altinn.Common.AccessToken@5.0.5
 - pkg:nuget/Altinn.Common.AccessToken@5.1.14
 - pkg:nuget/Altinn.Common.AccessToken@5.1.19
+- pkg:nuget/Altinn.Common.AccessToken@5.1.22
 - pkg:nuget/Altinn.Common.AccessToken@5.1.6

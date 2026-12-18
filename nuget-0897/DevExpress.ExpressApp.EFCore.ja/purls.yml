@@ -15,3 +15,5 @@
 - pkg:nuget/DevExpress.ExpressApp.EFCore.ja@26.1.6-pre-26270
 - pkg:nuget/DevExpress.ExpressApp.EFCore.ja@26.1.6-pre-26277
 - pkg:nuget/DevExpress.ExpressApp.EFCore.ja@26.1.6-pre-26304
+- pkg:nuget/DevExpress.ExpressApp.EFCore.ja@26.2.2-beta
+- pkg:nuget/DevExpress.ExpressApp.EFCore.ja@26.2.3

@@ -18,6 +18,7 @@
 - pkg:nuget/BinaryObjectScanner@3.1.7
 - pkg:nuget/BinaryObjectScanner@3.1.8
 - pkg:nuget/BinaryObjectScanner@3.1.9
+- pkg:nuget/BinaryObjectScanner@3.10.1
 - pkg:nuget/BinaryObjectScanner@3.2.0
 - pkg:nuget/BinaryObjectScanner@3.2.1
 - pkg:nuget/BinaryObjectScanner@3.2.2

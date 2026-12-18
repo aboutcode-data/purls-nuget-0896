@@ -590,3 +590,4 @@
 - pkg:nuget/AWSSDK.SageMakerMetrics@4.0.4.6
 - pkg:nuget/AWSSDK.SageMakerMetrics@4.1.0.5
 - pkg:nuget/AWSSDK.SageMakerMetrics@4.1.100
+- pkg:nuget/AWSSDK.SageMakerMetrics@4.1.100.1

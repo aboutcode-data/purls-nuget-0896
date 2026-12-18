@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.CalCom.OpenApiClientUtil@11.0.293
 - pkg:nuget/Soenneker.CalCom.OpenApiClientUtil@11.0.295
 - pkg:nuget/Soenneker.CalCom.OpenApiClientUtil@11.0.298
+- pkg:nuget/Soenneker.CalCom.OpenApiClientUtil@11.0.303
 - pkg:nuget/Soenneker.CalCom.OpenApiClientUtil@4.0.106
 - pkg:nuget/Soenneker.CalCom.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.CalCom.OpenApiClientUtil@4.0.128

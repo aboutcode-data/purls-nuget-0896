@@ -328,3 +328,4 @@
 - pkg:nuget/TUnit.Playwright@1.91.1
 - pkg:nuget/TUnit.Playwright@1.95.2
 - pkg:nuget/TUnit.Playwright@1.95.3
+- pkg:nuget/TUnit.Playwright@1.95.5

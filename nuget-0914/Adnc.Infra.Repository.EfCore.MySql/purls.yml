@@ -20,3 +20,4 @@
 - pkg:nuget/Adnc.Infra.Repository.EfCore.MySql@1.0.0-preview-250338
 - pkg:nuget/Adnc.Infra.Repository.EfCore.MySql@1.0.0-preview-250339
 - pkg:nuget/Adnc.Infra.Repository.EfCore.MySql@1.0.1
+- pkg:nuget/Adnc.Infra.Repository.EfCore.MySql@1.10.0

@@ -112,6 +112,7 @@
 - pkg:nuget/CheckoutSDK@5.3.0
 - pkg:nuget/CheckoutSDK@5.4.0
 - pkg:nuget/CheckoutSDK@5.7.0
+- pkg:nuget/CheckoutSDK@6.11.0
 - pkg:nuget/CheckoutSDK@6.7.0
 - pkg:nuget/CheckoutSDK@6.7.1
 - pkg:nuget/CheckoutSDK@6.9.0

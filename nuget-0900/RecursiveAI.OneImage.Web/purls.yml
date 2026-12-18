@@ -2,4 +2,5 @@
 - pkg:nuget/RecursiveAI.OneImage.Web@1.11.5
 - pkg:nuget/RecursiveAI.OneImage.Web@1.11.5-preview.1
 - pkg:nuget/RecursiveAI.OneImage.Web@1.11.8
+- pkg:nuget/RecursiveAI.OneImage.Web@1.13.0
 - pkg:nuget/RecursiveAI.OneImage.Web@1.7.0

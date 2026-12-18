@@ -18,6 +18,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder@17.0.0-beta.1075
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder@17.0.0-beta.1078
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder@17.0.1-beta.1140
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder@17.0.1-beta.1222
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder@9.0.0
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder@9.0.0-beta.54
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder@9.0.0-beta.63

@@ -70,4 +70,5 @@
 - pkg:nuget/Mocha@16.8.0-p.7
 - pkg:nuget/Mocha@16.8.0-p.8
 - pkg:nuget/Mocha@16.8.0-p.9
+- pkg:nuget/Mocha@16.8.3
 - pkg:nuget/Mocha@16.8.3-p.1

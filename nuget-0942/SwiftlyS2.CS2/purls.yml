@@ -132,3 +132,5 @@
 - pkg:nuget/SwiftlyS2.CS2@1.5.6
 - pkg:nuget/SwiftlyS2.CS2@1.5.8
 - pkg:nuget/SwiftlyS2.CS2@1.5.8-beta.7
+- pkg:nuget/SwiftlyS2.CS2@1.5.9-beta.3
+- pkg:nuget/SwiftlyS2.CS2@1.5.9-beta.4

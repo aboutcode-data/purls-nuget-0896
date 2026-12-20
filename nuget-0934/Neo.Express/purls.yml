@@ -21,6 +21,7 @@
 - pkg:nuget/Neo.Express@3.0.5
 - pkg:nuget/Neo.Express@3.1.38
 - pkg:nuget/Neo.Express@3.1.46
+- pkg:nuget/Neo.Express@3.11.3
 - pkg:nuget/Neo.Express@3.3.21
 - pkg:nuget/Neo.Express@3.3.27
 - pkg:nuget/Neo.Express@3.4.18

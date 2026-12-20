@@ -1,3 +1,7 @@
+- pkg:nuget/Soenneker.Encryption.AesGcm@11.0.100
+- pkg:nuget/Soenneker.Encryption.AesGcm@11.0.111
+- pkg:nuget/Soenneker.Encryption.AesGcm@11.0.113
+- pkg:nuget/Soenneker.Encryption.AesGcm@11.0.114
 - pkg:nuget/Soenneker.Encryption.AesGcm@11.0.72
 - pkg:nuget/Soenneker.Encryption.AesGcm@11.0.75
 - pkg:nuget/Soenneker.Encryption.AesGcm@11.0.80

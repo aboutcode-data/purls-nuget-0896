@@ -10,6 +10,17 @@
 - pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.185
 - pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.187
 - pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.194
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.212
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.215
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.219
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.224
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.229
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.231
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.240
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.241
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.244
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.246
+- pkg:nuget/Soenneker.Slack.OpenApiClientUtil@11.0.247
 - pkg:nuget/Soenneker.Slack.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.Slack.OpenApiClientUtil@4.0.110
 - pkg:nuget/Soenneker.Slack.OpenApiClientUtil@4.0.112

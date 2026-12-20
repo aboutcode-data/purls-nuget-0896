@@ -35,3 +35,4 @@
 - pkg:nuget/LLL.DurableTask.EFCore.MySql@1.2.0-preview
 - pkg:nuget/LLL.DurableTask.EFCore.MySql@1.3.0-preview
 - pkg:nuget/LLL.DurableTask.EFCore.MySql@1.4.0-preview
+- pkg:nuget/LLL.DurableTask.EFCore.MySql@1.7.0-alpha

@@ -394,6 +394,7 @@
 - pkg:nuget/Xamarin.DocumentReader.Api.Android@9.12.1058-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.Android@9.12.1067-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.Android@9.12.1068-rc
+- pkg:nuget/Xamarin.DocumentReader.Api.Android@9.12.1084-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.Android@9.2.462-nightly
 - pkg:nuget/Xamarin.DocumentReader.Api.Android@9.2.507-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.Android@9.2.517-rc

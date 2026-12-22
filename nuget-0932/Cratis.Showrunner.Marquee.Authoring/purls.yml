@@ -11,3 +11,6 @@
 - pkg:nuget/Cratis.Showrunner.Marquee.Authoring@3.6.0
 - pkg:nuget/Cratis.Showrunner.Marquee.Authoring@4.3.0
 - pkg:nuget/Cratis.Showrunner.Marquee.Authoring@4.7.0
+- pkg:nuget/Cratis.Showrunner.Marquee.Authoring@5.1.1
+- pkg:nuget/Cratis.Showrunner.Marquee.Authoring@5.4.0
+- pkg:nuget/Cratis.Showrunner.Marquee.Authoring@5.5.0

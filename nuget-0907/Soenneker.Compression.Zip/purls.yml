@@ -4,6 +4,7 @@
 - pkg:nuget/Soenneker.Compression.Zip@11.0.121
 - pkg:nuget/Soenneker.Compression.Zip@11.0.128
 - pkg:nuget/Soenneker.Compression.Zip@11.0.131
+- pkg:nuget/Soenneker.Compression.Zip@11.0.133
 - pkg:nuget/Soenneker.Compression.Zip@11.0.60
 - pkg:nuget/Soenneker.Compression.Zip@11.0.68
 - pkg:nuget/Soenneker.Compression.Zip@11.0.70

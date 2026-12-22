@@ -17,6 +17,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Dapr@17.0.1-beta.1140
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Dapr@17.0.1-beta.1222
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Dapr@17.0.1-beta.1224
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Dapr@17.0.1-beta.1226
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Dapr@9.1.1-beta.168
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Dapr@9.1.1-beta.169
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Dapr@9.1.1-beta.173

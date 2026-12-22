@@ -9,3 +9,6 @@
 - pkg:nuget/Octopus.Nuke.Utilities.Text.Yaml@11.0.407
 - pkg:nuget/Octopus.Nuke.Utilities.Text.Yaml@11.0.481
 - pkg:nuget/Octopus.Nuke.Utilities.Text.Yaml@11.0.483
+- pkg:nuget/Octopus.Nuke.Utilities.Text.Yaml@11.0.528
+- pkg:nuget/Octopus.Nuke.Utilities.Text.Yaml@11.0.535
+- pkg:nuget/Octopus.Nuke.Utilities.Text.Yaml@11.0.547

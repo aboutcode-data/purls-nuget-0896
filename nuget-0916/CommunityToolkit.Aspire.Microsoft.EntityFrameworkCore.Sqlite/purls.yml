@@ -17,6 +17,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Microsoft.EntityFrameworkCore.Sqlite@17.0.1-beta.1140
 - pkg:nuget/CommunityToolkit.Aspire.Microsoft.EntityFrameworkCore.Sqlite@17.0.1-beta.1222
 - pkg:nuget/CommunityToolkit.Aspire.Microsoft.EntityFrameworkCore.Sqlite@17.0.1-beta.1224
+- pkg:nuget/CommunityToolkit.Aspire.Microsoft.EntityFrameworkCore.Sqlite@17.0.1-beta.1226
 - pkg:nuget/CommunityToolkit.Aspire.Microsoft.EntityFrameworkCore.Sqlite@9.1.1-beta.135
 - pkg:nuget/CommunityToolkit.Aspire.Microsoft.EntityFrameworkCore.Sqlite@9.1.1-beta.136
 - pkg:nuget/CommunityToolkit.Aspire.Microsoft.EntityFrameworkCore.Sqlite@9.1.1-beta.137

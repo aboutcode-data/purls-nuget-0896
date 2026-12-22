@@ -20,7 +20,9 @@
 - pkg:nuget/Camunda.Orchestration.Sdk@11.0.0-alpha.34
 - pkg:nuget/Camunda.Orchestration.Sdk@11.0.0-alpha.35
 - pkg:nuget/Camunda.Orchestration.Sdk@11.0.0-alpha.41
+- pkg:nuget/Camunda.Orchestration.Sdk@11.0.0-alpha.57
 - pkg:nuget/Camunda.Orchestration.Sdk@11.0.0-alpha.6
+- pkg:nuget/Camunda.Orchestration.Sdk@11.0.0-alpha.60
 - pkg:nuget/Camunda.Orchestration.Sdk@11.0.0-alpha.8
 - pkg:nuget/Camunda.Orchestration.Sdk@8.9.0-alpha.18
 - pkg:nuget/Camunda.Orchestration.Sdk@8.9.0-alpha.19

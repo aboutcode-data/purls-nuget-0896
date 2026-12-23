@@ -50,6 +50,7 @@
 - pkg:nuget/MG.BuildingBlock.Infra.EF@0.0.57-alpha
 - pkg:nuget/MG.BuildingBlock.Infra.EF@0.0.6-alpha
 - pkg:nuget/MG.BuildingBlock.Infra.EF@0.0.62-alpha
+- pkg:nuget/MG.BuildingBlock.Infra.EF@0.0.66-alpha
 - pkg:nuget/MG.BuildingBlock.Infra.EF@0.0.7-alpha
 - pkg:nuget/MG.BuildingBlock.Infra.EF@0.0.8-alpha
 - pkg:nuget/MG.BuildingBlock.Infra.EF@0.0.9-alpha

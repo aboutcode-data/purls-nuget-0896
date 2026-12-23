@@ -1,5 +1,6 @@
 - pkg:nuget/Soenneker.Lemlist.OpenApiClient@11.0.114
 - pkg:nuget/Soenneker.Lemlist.OpenApiClient@11.0.116
+- pkg:nuget/Soenneker.Lemlist.OpenApiClient@11.0.120
 - pkg:nuget/Soenneker.Lemlist.OpenApiClient@11.0.69
 - pkg:nuget/Soenneker.Lemlist.OpenApiClient@11.0.70
 - pkg:nuget/Soenneker.Lemlist.OpenApiClient@11.0.77

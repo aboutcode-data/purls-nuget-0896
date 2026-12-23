@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.Calendly.OpenApiClientUtil@11.0.330
 - pkg:nuget/Soenneker.Calendly.OpenApiClientUtil@11.0.335
 - pkg:nuget/Soenneker.Calendly.OpenApiClientUtil@11.0.340
+- pkg:nuget/Soenneker.Calendly.OpenApiClientUtil@11.0.348
 - pkg:nuget/Soenneker.Calendly.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Calendly.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Calendly.OpenApiClientUtil@4.0.104

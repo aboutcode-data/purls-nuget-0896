@@ -98,6 +98,7 @@
 - pkg:nuget/DocFX.Plugins.Roadmap@1.0.661
 - pkg:nuget/DocFX.Plugins.Roadmap@1.0.672
 - pkg:nuget/DocFX.Plugins.Roadmap@1.0.674
+- pkg:nuget/DocFX.Plugins.Roadmap@1.0.693
 - pkg:nuget/DocFX.Plugins.Roadmap@1.0.76
 - pkg:nuget/DocFX.Plugins.Roadmap@1.0.77
 - pkg:nuget/DocFX.Plugins.Roadmap@1.0.8

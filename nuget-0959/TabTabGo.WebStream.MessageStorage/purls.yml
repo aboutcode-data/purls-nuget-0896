@@ -11,3 +11,4 @@
 - pkg:nuget/TabTabGo.WebStream.MessageStorage@0.1.4
 - pkg:nuget/TabTabGo.WebStream.MessageStorage@0.1.4-alpha01
 - pkg:nuget/TabTabGo.WebStream.MessageStorage@0.1.5-alpha01
+- pkg:nuget/TabTabGo.WebStream.MessageStorage@8.0.0

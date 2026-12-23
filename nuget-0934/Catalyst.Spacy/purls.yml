@@ -80,6 +80,7 @@
 - pkg:nuget/Catalyst.Spacy@1.0.63843
 - pkg:nuget/Catalyst.Spacy@26.10.6514
 - pkg:nuget/Catalyst.Spacy@26.12.9694
+- pkg:nuget/Catalyst.Spacy@26.12.9830
 - pkg:nuget/Catalyst.Spacy@26.3.60
 - pkg:nuget/Catalyst.Spacy@26.5.1012
 - pkg:nuget/Catalyst.Spacy@26.6.1528

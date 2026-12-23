@@ -23,6 +23,7 @@
 - pkg:nuget/Soenneker.Cloudflare.Ssl@11.0.678
 - pkg:nuget/Soenneker.Cloudflare.Ssl@11.0.679
 - pkg:nuget/Soenneker.Cloudflare.Ssl@11.0.680
+- pkg:nuget/Soenneker.Cloudflare.Ssl@11.0.682
 - pkg:nuget/Soenneker.Cloudflare.Ssl@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Ssl@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Ssl@3.0.100

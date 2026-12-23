@@ -24,6 +24,7 @@
 - pkg:nuget/Bold.Data.Analytics.Base@14.1.23
 - pkg:nuget/Bold.Data.Analytics.Base@15.1.16
 - pkg:nuget/Bold.Data.Analytics.Base@16.1.12
+- pkg:nuget/Bold.Data.Analytics.Base@16.1.14
 - pkg:nuget/Bold.Data.Analytics.Base@4.2.52
 - pkg:nuget/Bold.Data.Analytics.Base@4.2.66
 - pkg:nuget/Bold.Data.Analytics.Base@4.2.68

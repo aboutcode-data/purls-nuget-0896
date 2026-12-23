@@ -17,6 +17,10 @@
 - pkg:nuget/Soenneker.Tests.HostedUnit@11.0.448
 - pkg:nuget/Soenneker.Tests.HostedUnit@11.0.453
 - pkg:nuget/Soenneker.Tests.HostedUnit@11.0.462
+- pkg:nuget/Soenneker.Tests.HostedUnit@11.0.469
+- pkg:nuget/Soenneker.Tests.HostedUnit@11.0.472
+- pkg:nuget/Soenneker.Tests.HostedUnit@11.0.473
+- pkg:nuget/Soenneker.Tests.HostedUnit@11.0.476
 - pkg:nuget/Soenneker.Tests.HostedUnit@4.0.1
 - pkg:nuget/Soenneker.Tests.HostedUnit@4.0.108
 - pkg:nuget/Soenneker.Tests.HostedUnit@4.0.12

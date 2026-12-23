@@ -1,0 +1,3 @@
+- pkg:nuget/DacDeploy.Core@0.1.0
+- pkg:nuget/DacDeploy.Core@0.2.2
+- pkg:nuget/DacDeploy.Core@0.4.0

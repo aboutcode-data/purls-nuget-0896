@@ -60,6 +60,7 @@
 - pkg:nuget/OCI.DotNetSDK.Dns@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Dns@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Dns@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Dns@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Dns@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Dns@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Dns@17.1.0

@@ -6,6 +6,9 @@
 - pkg:nuget/Webority.Security.ExternalIdentity@0.1.5
 - pkg:nuget/Webority.Security.ExternalIdentity@0.1.6
 - pkg:nuget/Webority.Security.ExternalIdentity@0.10.0
+- pkg:nuget/Webority.Security.ExternalIdentity@0.103.2
+- pkg:nuget/Webority.Security.ExternalIdentity@0.105.0
+- pkg:nuget/Webority.Security.ExternalIdentity@0.106.0
 - pkg:nuget/Webority.Security.ExternalIdentity@0.11.0
 - pkg:nuget/Webority.Security.ExternalIdentity@0.11.1
 - pkg:nuget/Webority.Security.ExternalIdentity@0.11.2

@@ -8,6 +8,8 @@
 - pkg:nuget/Soenneker.SignalR.Web.Client@11.0.892
 - pkg:nuget/Soenneker.SignalR.Web.Client@11.0.901
 - pkg:nuget/Soenneker.SignalR.Web.Client@11.0.912
+- pkg:nuget/Soenneker.SignalR.Web.Client@11.0.914
+- pkg:nuget/Soenneker.SignalR.Web.Client@11.0.917
 - pkg:nuget/Soenneker.SignalR.Web.Client@2.1.1
 - pkg:nuget/Soenneker.SignalR.Web.Client@2.1.10
 - pkg:nuget/Soenneker.SignalR.Web.Client@2.1.100

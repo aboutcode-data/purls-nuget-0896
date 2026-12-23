@@ -11,3 +11,4 @@
 - pkg:nuget/Eternet.RabbitMQ.Client.Abstractions@1.0.7
 - pkg:nuget/Eternet.RabbitMQ.Client.Abstractions@1.0.8
 - pkg:nuget/Eternet.RabbitMQ.Client.Abstractions@1.0.9
+- pkg:nuget/Eternet.RabbitMQ.Client.Abstractions@2.0.0

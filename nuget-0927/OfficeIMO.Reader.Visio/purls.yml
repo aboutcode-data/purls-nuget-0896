@@ -8,3 +8,4 @@
 - pkg:nuget/OfficeIMO.Reader.Visio@3.4.5
 - pkg:nuget/OfficeIMO.Reader.Visio@3.5.3
 - pkg:nuget/OfficeIMO.Reader.Visio@3.6.1
+- pkg:nuget/OfficeIMO.Reader.Visio@4.0.0

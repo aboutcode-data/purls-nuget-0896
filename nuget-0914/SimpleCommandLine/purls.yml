@@ -48,6 +48,7 @@
 - pkg:nuget/SimpleCommandLine@0.40.2
 - pkg:nuget/SimpleCommandLine@0.44.0
 - pkg:nuget/SimpleCommandLine@0.5.0
+- pkg:nuget/SimpleCommandLine@0.51.0
 - pkg:nuget/SimpleCommandLine@0.6.0
 - pkg:nuget/SimpleCommandLine@0.7.0
 - pkg:nuget/SimpleCommandLine@0.8.0

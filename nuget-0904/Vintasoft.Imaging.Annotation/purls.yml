@@ -169,6 +169,7 @@
 - pkg:nuget/Vintasoft.Imaging.Annotation@15.2.2.1
 - pkg:nuget/Vintasoft.Imaging.Annotation@15.2.4.1
 - pkg:nuget/Vintasoft.Imaging.Annotation@15.2.5.1
+- pkg:nuget/Vintasoft.Imaging.Annotation@15.3.0.1
 - pkg:nuget/Vintasoft.Imaging.Annotation@8.4.11.1
 - pkg:nuget/Vintasoft.Imaging.Annotation@8.4.12.1
 - pkg:nuget/Vintasoft.Imaging.Annotation@8.4.13.1

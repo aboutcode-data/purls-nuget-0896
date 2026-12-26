@@ -276,6 +276,7 @@
 - pkg:nuget/AutoSDK.CLI@0.35.0-preview.2.188
 - pkg:nuget/AutoSDK.CLI@0.35.0-preview.2.211
 - pkg:nuget/AutoSDK.CLI@0.35.0-preview.2.22
+- pkg:nuget/AutoSDK.CLI@0.35.0-preview.2.235
 - pkg:nuget/AutoSDK.CLI@0.35.0-preview.2.26
 - pkg:nuget/AutoSDK.CLI@0.35.0-preview.2.27
 - pkg:nuget/AutoSDK.CLI@0.35.0-preview.2.37

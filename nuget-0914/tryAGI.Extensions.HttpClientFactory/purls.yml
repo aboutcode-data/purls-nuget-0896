@@ -15,6 +15,7 @@
 - pkg:nuget/tryAGI.Extensions.HttpClientFactory@0.35.0-preview.2.188
 - pkg:nuget/tryAGI.Extensions.HttpClientFactory@0.35.0-preview.2.211
 - pkg:nuget/tryAGI.Extensions.HttpClientFactory@0.35.0-preview.2.22
+- pkg:nuget/tryAGI.Extensions.HttpClientFactory@0.35.0-preview.2.235
 - pkg:nuget/tryAGI.Extensions.HttpClientFactory@0.35.0-preview.2.26
 - pkg:nuget/tryAGI.Extensions.HttpClientFactory@0.35.0-preview.2.27
 - pkg:nuget/tryAGI.Extensions.HttpClientFactory@0.35.0-preview.2.37

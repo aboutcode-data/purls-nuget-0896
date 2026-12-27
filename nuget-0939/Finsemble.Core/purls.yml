@@ -263,6 +263,7 @@
 - pkg:nuget/Finsemble.Core@9.10.4-beta.2
 - pkg:nuget/Finsemble.Core@9.10.41
 - pkg:nuget/Finsemble.Core@9.10.41-beta.1
+- pkg:nuget/Finsemble.Core@9.10.46
 - pkg:nuget/Finsemble.Core@9.10.5-beta.2
 - pkg:nuget/Finsemble.Core@9.10.5-beta.3
 - pkg:nuget/Finsemble.Core@9.10.6-beta.1

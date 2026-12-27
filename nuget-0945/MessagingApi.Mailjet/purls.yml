@@ -8,3 +8,4 @@
 - pkg:nuget/MessagingApi.Mailjet@4.0.0
 - pkg:nuget/MessagingApi.Mailjet@5.0.0
 - pkg:nuget/MessagingApi.Mailjet@5.0.1
+- pkg:nuget/MessagingApi.Mailjet@7.1.1

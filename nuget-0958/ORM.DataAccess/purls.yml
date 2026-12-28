@@ -140,4 +140,6 @@
 - pkg:nuget/ORM.DataAccess@27.0.19
 - pkg:nuget/ORM.DataAccess@27.0.2
 - pkg:nuget/ORM.DataAccess@27.0.22
+- pkg:nuget/ORM.DataAccess@27.0.25
+- pkg:nuget/ORM.DataAccess@27.0.26
 - pkg:nuget/ORM.DataAccess@27.0.7

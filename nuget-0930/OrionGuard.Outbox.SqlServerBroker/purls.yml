@@ -1,0 +1,4 @@
+- pkg:nuget/OrionGuard.Outbox.SqlServerBroker@6.5.11
+- pkg:nuget/OrionGuard.Outbox.SqlServerBroker@6.5.27
+- pkg:nuget/OrionGuard.Outbox.SqlServerBroker@6.5.8
+- pkg:nuget/OrionGuard.Outbox.SqlServerBroker@6.6.2

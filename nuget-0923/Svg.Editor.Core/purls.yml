@@ -1,1 +1,5 @@
 - pkg:nuget/Svg.Editor.Core@3.6.0
+- pkg:nuget/Svg.Editor.Core@4.9.1
+- pkg:nuget/Svg.Editor.Core@5.1.1
+- pkg:nuget/Svg.Editor.Core@5.2.1
+- pkg:nuget/Svg.Editor.Core@5.2.4

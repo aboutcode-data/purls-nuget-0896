@@ -1,4 +1,5 @@
 - pkg:nuget/BorrowedTorch.Nature@0.0.3
+- pkg:nuget/BorrowedTorch.Nature@0.100.1
 - pkg:nuget/BorrowedTorch.Nature@0.11.1
 - pkg:nuget/BorrowedTorch.Nature@0.11.2
 - pkg:nuget/BorrowedTorch.Nature@0.4.0

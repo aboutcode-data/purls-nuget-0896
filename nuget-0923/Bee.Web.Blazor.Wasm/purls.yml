@@ -1,0 +1,3 @@
+- pkg:nuget/Bee.Web.Blazor.Wasm@4.10.0
+- pkg:nuget/Bee.Web.Blazor.Wasm@4.12.1
+- pkg:nuget/Bee.Web.Blazor.Wasm@4.7.0

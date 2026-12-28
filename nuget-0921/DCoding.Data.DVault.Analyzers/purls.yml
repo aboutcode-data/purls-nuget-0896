@@ -1,2 +1,7 @@
 - pkg:nuget/DCoding.Data.DVault.Analyzers@0.13.0
 - pkg:nuget/DCoding.Data.DVault.Analyzers@0.15.0
+- pkg:nuget/DCoding.Data.DVault.Analyzers@0.24.0
+- pkg:nuget/DCoding.Data.DVault.Analyzers@10.33.0
+- pkg:nuget/DCoding.Data.DVault.Analyzers@10.38.0
+- pkg:nuget/DCoding.Data.DVault.Analyzers@8.33.0
+- pkg:nuget/DCoding.Data.DVault.Analyzers@8.38.0

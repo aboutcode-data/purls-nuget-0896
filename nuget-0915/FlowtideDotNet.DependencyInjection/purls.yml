@@ -71,3 +71,4 @@
 - pkg:nuget/FlowtideDotNet.DependencyInjection@0.16.0-alpha7
 - pkg:nuget/FlowtideDotNet.DependencyInjection@0.16.0-alpha8
 - pkg:nuget/FlowtideDotNet.DependencyInjection@0.16.0-alpha9
+- pkg:nuget/FlowtideDotNet.DependencyInjection@0.16.0-rc1

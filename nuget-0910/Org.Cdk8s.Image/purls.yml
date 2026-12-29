@@ -321,3 +321,4 @@
 - pkg:nuget/Org.Cdk8s.Image@0.2.813
 - pkg:nuget/Org.Cdk8s.Image@0.2.827
 - pkg:nuget/Org.Cdk8s.Image@0.2.831
+- pkg:nuget/Org.Cdk8s.Image@0.2.839

@@ -135,6 +135,9 @@
 - pkg:nuget/Rask.Mail@0.24.1-alpha.0.3139
 - pkg:nuget/Rask.Mail@0.24.1-alpha.0.3442
 - pkg:nuget/Rask.Mail@0.24.1-alpha.0.3518
+- pkg:nuget/Rask.Mail@0.24.1-alpha.0.3568
+- pkg:nuget/Rask.Mail@0.24.1-alpha.0.3588
+- pkg:nuget/Rask.Mail@0.24.1-alpha.0.3607
 - pkg:nuget/Rask.Mail@0.24.1-alpha.0.489
 - pkg:nuget/Rask.Mail@0.24.1-alpha.0.51
 - pkg:nuget/Rask.Mail@0.24.1-alpha.0.752

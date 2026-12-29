@@ -61,6 +61,7 @@
 - pkg:nuget/Kronikol.Extensions.SQS@5.31.2
 - pkg:nuget/Kronikol.Extensions.SQS@5.35.2
 - pkg:nuget/Kronikol.Extensions.SQS@5.36.5
+- pkg:nuget/Kronikol.Extensions.SQS@5.38.2
 - pkg:nuget/Kronikol.Extensions.SQS@5.4.2
 - pkg:nuget/Kronikol.Extensions.SQS@5.6.0
 - pkg:nuget/Kronikol.Extensions.SQS@5.7.3

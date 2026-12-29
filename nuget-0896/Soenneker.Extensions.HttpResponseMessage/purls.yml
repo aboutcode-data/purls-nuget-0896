@@ -255,6 +255,7 @@
 - pkg:nuget/Soenneker.Extensions.HttpResponseMessage@11.0.2781
 - pkg:nuget/Soenneker.Extensions.HttpResponseMessage@11.0.2797
 - pkg:nuget/Soenneker.Extensions.HttpResponseMessage@11.0.2798
+- pkg:nuget/Soenneker.Extensions.HttpResponseMessage@11.0.2801
 - pkg:nuget/Soenneker.Extensions.HttpResponseMessage@2.0.1
 - pkg:nuget/Soenneker.Extensions.HttpResponseMessage@2.0.2
 - pkg:nuget/Soenneker.Extensions.HttpResponseMessage@2.0.229

@@ -13,4 +13,7 @@
 - pkg:nuget/RiktigRefactor.CSharp.Tool@0.1.1-ci.45
 - pkg:nuget/RiktigRefactor.CSharp.Tool@0.1.1-ci.70
 - pkg:nuget/RiktigRefactor.CSharp.Tool@0.1.1-ci.8
+- pkg:nuget/RiktigRefactor.CSharp.Tool@0.2.1-ci.117
+- pkg:nuget/RiktigRefactor.CSharp.Tool@0.2.1-ci.141
+- pkg:nuget/RiktigRefactor.CSharp.Tool@0.2.1-ci.143
 - pkg:nuget/RiktigRefactor.CSharp.Tool@0.2.1-ci.31

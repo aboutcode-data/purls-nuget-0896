@@ -21,6 +21,7 @@
 - pkg:nuget/Soenneker.Slack.HttpClients@11.0.229
 - pkg:nuget/Soenneker.Slack.HttpClients@11.0.231
 - pkg:nuget/Soenneker.Slack.HttpClients@11.0.236
+- pkg:nuget/Soenneker.Slack.HttpClients@11.0.244
 - pkg:nuget/Soenneker.Slack.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Slack.HttpClients@4.0.114
 - pkg:nuget/Soenneker.Slack.HttpClients@4.0.143

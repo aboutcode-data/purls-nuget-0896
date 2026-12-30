@@ -34,6 +34,7 @@
 - pkg:nuget/Soenneker.Blazor.MediaQuery@11.0.2019
 - pkg:nuget/Soenneker.Blazor.MediaQuery@11.0.2023
 - pkg:nuget/Soenneker.Blazor.MediaQuery@11.0.2031
+- pkg:nuget/Soenneker.Blazor.MediaQuery@11.0.2036
 - pkg:nuget/Soenneker.Blazor.MediaQuery@2.1.1
 - pkg:nuget/Soenneker.Blazor.MediaQuery@2.1.10
 - pkg:nuget/Soenneker.Blazor.MediaQuery@2.1.100

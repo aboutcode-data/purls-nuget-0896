@@ -33,3 +33,5 @@
 - pkg:nuget/Rnwood.Smtp4dev.linux-arm@3.20.1
 - pkg:nuget/Rnwood.Smtp4dev.linux-arm@3.21.0
 - pkg:nuget/Rnwood.Smtp4dev.linux-arm@3.21.0-ci20261224183
+- pkg:nuget/Rnwood.Smtp4dev.linux-arm@3.22.0-ci20261228325
+- pkg:nuget/Rnwood.Smtp4dev.linux-arm@3.22.0-ci20261229376

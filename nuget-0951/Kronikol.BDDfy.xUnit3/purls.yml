@@ -62,5 +62,7 @@
 - pkg:nuget/Kronikol.BDDfy.xUnit3@5.35.2
 - pkg:nuget/Kronikol.BDDfy.xUnit3@5.36.5
 - pkg:nuget/Kronikol.BDDfy.xUnit3@5.4.2
+- pkg:nuget/Kronikol.BDDfy.xUnit3@5.43.0
+- pkg:nuget/Kronikol.BDDfy.xUnit3@5.44.0
 - pkg:nuget/Kronikol.BDDfy.xUnit3@5.6.0
 - pkg:nuget/Kronikol.BDDfy.xUnit3@5.7.3

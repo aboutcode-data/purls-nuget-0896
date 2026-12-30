@@ -54,5 +54,6 @@
 - pkg:nuget/Kronikol.Extensions.ProxyTap@5.35.2
 - pkg:nuget/Kronikol.Extensions.ProxyTap@5.4.2
 - pkg:nuget/Kronikol.Extensions.ProxyTap@5.41.0
+- pkg:nuget/Kronikol.Extensions.ProxyTap@5.43.0
 - pkg:nuget/Kronikol.Extensions.ProxyTap@5.6.0
 - pkg:nuget/Kronikol.Extensions.ProxyTap@5.7.3

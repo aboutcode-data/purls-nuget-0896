@@ -57,4 +57,5 @@
 - pkg:nuget/Kronikol.LightBDD.xUnit3@5.34.1
 - pkg:nuget/Kronikol.LightBDD.xUnit3@5.35.2
 - pkg:nuget/Kronikol.LightBDD.xUnit3@5.4.2
+- pkg:nuget/Kronikol.LightBDD.xUnit3@5.43.0
 - pkg:nuget/Kronikol.LightBDD.xUnit3@5.6.0

@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.Nubilus.Azure.Cosmos@11.0.388
 - pkg:nuget/Soenneker.Nubilus.Azure.Cosmos@11.0.395
 - pkg:nuget/Soenneker.Nubilus.Azure.Cosmos@11.0.399
+- pkg:nuget/Soenneker.Nubilus.Azure.Cosmos@11.0.401
 - pkg:nuget/Soenneker.Nubilus.Azure.Cosmos@3.0.1
 - pkg:nuget/Soenneker.Nubilus.Azure.Cosmos@3.0.10
 - pkg:nuget/Soenneker.Nubilus.Azure.Cosmos@3.0.11

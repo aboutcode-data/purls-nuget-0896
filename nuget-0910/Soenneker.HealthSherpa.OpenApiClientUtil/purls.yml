@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.HealthSherpa.OpenApiClientUtil@11.0.182
 - pkg:nuget/Soenneker.HealthSherpa.OpenApiClientUtil@11.0.184
 - pkg:nuget/Soenneker.HealthSherpa.OpenApiClientUtil@11.0.186
+- pkg:nuget/Soenneker.HealthSherpa.OpenApiClientUtil@11.0.193
 - pkg:nuget/Soenneker.HealthSherpa.OpenApiClientUtil@4.0.101
 - pkg:nuget/Soenneker.HealthSherpa.OpenApiClientUtil@4.0.14
 - pkg:nuget/Soenneker.HealthSherpa.OpenApiClientUtil@4.0.16

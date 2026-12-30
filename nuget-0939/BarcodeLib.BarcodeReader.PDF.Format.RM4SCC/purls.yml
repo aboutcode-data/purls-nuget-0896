@@ -32,4 +32,6 @@
 - pkg:nuget/BarcodeLib.BarcodeReader.PDF.Format.RM4SCC@7.0.0.73
 - pkg:nuget/BarcodeLib.BarcodeReader.PDF.Format.RM4SCC@7.0.0.74
 - pkg:nuget/BarcodeLib.BarcodeReader.PDF.Format.RM4SCC@7.0.0.8
+- pkg:nuget/BarcodeLib.BarcodeReader.PDF.Format.RM4SCC@7.0.0.86
+- pkg:nuget/BarcodeLib.BarcodeReader.PDF.Format.RM4SCC@7.0.0.87
 - pkg:nuget/BarcodeLib.BarcodeReader.PDF.Format.RM4SCC@7.0.0.9

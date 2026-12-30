@@ -12,3 +12,5 @@
 - pkg:nuget/dotnet-agents@0.1.269
 - pkg:nuget/dotnet-agents@0.1.272
 - pkg:nuget/dotnet-agents@0.1.291
+- pkg:nuget/dotnet-agents@0.1.338
+- pkg:nuget/dotnet-agents@0.1.339

@@ -214,6 +214,7 @@
 - pkg:nuget/Soenneker.Redis.Lock@11.0.3053
 - pkg:nuget/Soenneker.Redis.Lock@11.0.3058
 - pkg:nuget/Soenneker.Redis.Lock@11.0.3060
+- pkg:nuget/Soenneker.Redis.Lock@11.0.3062
 - pkg:nuget/Soenneker.Redis.Lock@2.0.194
 - pkg:nuget/Soenneker.Redis.Lock@2.0.195
 - pkg:nuget/Soenneker.Redis.Lock@2.0.196

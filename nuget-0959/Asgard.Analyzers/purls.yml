@@ -6,3 +6,4 @@
 - pkg:nuget/Asgard.Analyzers@5.0.2
 - pkg:nuget/Asgard.Analyzers@7.1.0
 - pkg:nuget/Asgard.Analyzers@8.0.0
+- pkg:nuget/Asgard.Analyzers@9.0.1

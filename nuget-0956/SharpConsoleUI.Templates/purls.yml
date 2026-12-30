@@ -2,6 +2,9 @@
 - pkg:nuget/SharpConsoleUI.Templates@2.10.13
 - pkg:nuget/SharpConsoleUI.Templates@2.10.7
 - pkg:nuget/SharpConsoleUI.Templates@2.10.8
+- pkg:nuget/SharpConsoleUI.Templates@2.15.0
+- pkg:nuget/SharpConsoleUI.Templates@2.16.1
+- pkg:nuget/SharpConsoleUI.Templates@2.16.2
 - pkg:nuget/SharpConsoleUI.Templates@2.4.48
 - pkg:nuget/SharpConsoleUI.Templates@2.4.59
 - pkg:nuget/SharpConsoleUI.Templates@2.4.63

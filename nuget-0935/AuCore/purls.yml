@@ -178,6 +178,7 @@
 - pkg:nuget/AuCore@2.5.1.2-pre
 - pkg:nuget/AuCore@2.5.18.250-pre
 - pkg:nuget/AuCore@2.5.19.250-pre
+- pkg:nuget/AuCore@2.5.24.250-pre
 - pkg:nuget/AuCore@2.5.5.1-pre
 - pkg:nuget/AuCore@2.5.5.2-pre
 - pkg:nuget/AuCore@2.5.5.3-pre

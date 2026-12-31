@@ -221,6 +221,8 @@
 - pkg:nuget/Sufficit.Blazor@1.26.1224.1357
 - pkg:nuget/Sufficit.Blazor@1.26.1224.1630
 - pkg:nuget/Sufficit.Blazor@1.26.1230
+- pkg:nuget/Sufficit.Blazor@1.26.1230.1333
+- pkg:nuget/Sufficit.Blazor@1.26.1230.1619
 - pkg:nuget/Sufficit.Blazor@1.26.206.2335
 - pkg:nuget/Sufficit.Blazor@1.26.216.1900
 - pkg:nuget/Sufficit.Blazor@1.26.223.429

@@ -72,4 +72,5 @@
 - pkg:nuget/Senparc.Ncf.Database.SqlServer@0.7.3-beta6
 - pkg:nuget/Senparc.Ncf.Database.SqlServer@0.8.0-beta6
 - pkg:nuget/Senparc.Ncf.Database.SqlServer@0.9.1-beta6
+- pkg:nuget/Senparc.Ncf.Database.SqlServer@1.0.2-preview.3
 - pkg:nuget/Senparc.Ncf.Database.SqlServer@10.8.4250-official

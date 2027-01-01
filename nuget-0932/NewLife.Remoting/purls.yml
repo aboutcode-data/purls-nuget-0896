@@ -232,3 +232,5 @@
 - pkg:nuget/NewLife.Remoting@4.0.2026.1129-beta0949
 - pkg:nuget/NewLife.Remoting@4.1.2026.1201
 - pkg:nuget/NewLife.Remoting@4.1.2026.1201-beta0921
+- pkg:nuget/NewLife.Remoting@4.2.2027.101
+- pkg:nuget/NewLife.Remoting@4.2.2027.101-beta1725

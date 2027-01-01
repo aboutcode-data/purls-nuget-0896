@@ -22,6 +22,8 @@
 - pkg:nuget/Cratis.Showrunner.BoxOffice@5.34.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice@5.36.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice@5.39.2
+- pkg:nuget/Cratis.Showrunner.BoxOffice@5.41.0
+- pkg:nuget/Cratis.Showrunner.BoxOffice@5.42.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice@5.5.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice@5.9.1
 - pkg:nuget/Cratis.Showrunner.BoxOffice@5.9.2

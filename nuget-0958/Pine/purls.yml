@@ -40,4 +40,6 @@
 - pkg:nuget/Pine@0.5.14
 - pkg:nuget/Pine@0.5.2
 - pkg:nuget/Pine@0.6.2
+- pkg:nuget/Pine@0.7.0
+- pkg:nuget/Pine@0.7.1
 - pkg:nuget/Pine@2022.209.0

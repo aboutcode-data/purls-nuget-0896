@@ -79,3 +79,5 @@
 - pkg:nuget/Sanet.MakaMek.Assets@0.70.1-preview
 - pkg:nuget/Sanet.MakaMek.Assets@0.70.14-preview
 - pkg:nuget/Sanet.MakaMek.Assets@0.70.15-preview
+- pkg:nuget/Sanet.MakaMek.Assets@0.71.11-preview
+- pkg:nuget/Sanet.MakaMek.Assets@0.71.8-preview

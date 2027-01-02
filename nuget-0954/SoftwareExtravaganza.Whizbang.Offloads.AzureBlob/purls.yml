@@ -142,6 +142,7 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.4522.0-alpha.4112
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.4522.0-alpha.4165
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.4522.0-alpha.4173
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.4522.0-alpha.4379
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.4522.0-alpha.565
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.4522.0-alpha.635
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.4522.0-alpha.9
@@ -160,6 +161,7 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.845.2-alpha.2
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.860.8-alpha.6
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.860.8-alpha.9
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.8901.0
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.959.0-alpha.1
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.959.1-alpha.12
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Offloads.AzureBlob@0.960.0-alpha.1

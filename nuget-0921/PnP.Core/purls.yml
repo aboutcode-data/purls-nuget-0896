@@ -1432,6 +1432,7 @@
 - pkg:nuget/PnP.Core@1.19.5-nightly
 - pkg:nuget/PnP.Core@1.19.50-nightly
 - pkg:nuget/PnP.Core@1.19.51-nightly
+- pkg:nuget/PnP.Core@1.19.56-nightly
 - pkg:nuget/PnP.Core@1.19.6-nightly
 - pkg:nuget/PnP.Core@1.2.0
 - pkg:nuget/PnP.Core@1.2.1-nightly
